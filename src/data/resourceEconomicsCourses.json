@@ -1,0 +1,639 @@
+[
+  {
+    "name": "5 th Semester",
+    "courses": [
+      {
+        "code": "AE-301",
+        "title": "Microeconomics",
+        "credits": "4(3-1)",
+        "type": "Major"
+      },
+      {
+        "code": "AE-303",
+        "title": "Mathematical Economics",
+        "credits": "3(3-0)",
+        "type": "Major"
+      },
+      {
+        "code": "DE-301",
+        "title": "Development Economics",
+        "credits": "3(3-0)",
+        "type": "Major"
+      },
+      {
+        "code": "MAB-301",
+        "title": "Agricultural Marketing",
+        "credits": "3(3-0)",
+        "type": "Major"
+      },
+      {
+        "code": "ERE-301",
+        "title": "Introduction to Environmental Economics",
+        "credits": "3(3-0)",
+        "type": "Major"
+      },
+      {
+        "code": "MAB-303",
+        "title": "Agricultural Management",
+        "credits": "3(3-0)",
+        "type": "Major"
+      }
+    ]
+  },
+  {
+    "name": "6 th Semester",
+    "courses": [
+      {
+        "code": "Stat-302",
+        "title": "Statistical Methods for Economics",
+        "credits": "3(3-0)",
+        "type": "Major"
+      },
+      {
+        "code": "DE-302",
+        "title": "Macroeconomics",
+        "credits": "4(3-1)",
+        "type": "Major"
+      },
+      {
+        "code": "AE-302",
+        "title": "Production Economics",
+        "credits": "4(3-1)",
+        "type": "Major"
+      },
+      {
+        "code": "ERE-302",
+        "title": "Project Management and Evaluation",
+        "credits": "3(3-0)",
+        "type": "Major"
+      },
+      {
+        "code": "DE-304",
+        "title": "Agricultural Finance",
+        "credits": "3(3-0)",
+        "type": "Major"
+      },
+      {
+        "code": "MAB-302",
+        "title": "Pricing of Agricultural Products",
+        "credits": "3(3-0)",
+        "type": "Major"
+      }
+    ]
+  },
+  {
+    "name": "7 th Semester",
+    "courses": [
+      {
+        "code": "ERE-405",
+        "title": "Introduction to Econometrics",
+        "credits": "4(3-1)",
+        "type": "Major"
+      },
+      {
+        "code": "RS-401",
+        "title": "Research Methods in Social Sciences",
+        "credits": "4(3-1)",
+        "type": "Major"
+      }
+    ]
+  },
+  {
+    "name": "8 th Semester",
+    "courses": [
+      {
+        "code": "ARE-412",
+        "title": "Internship and external Evaluation",
+        "credits": "10(0-10)",
+        "type": ""
+      }
+    ]
+  },
+  {
+    "name": "List of Elective Courses (Students will opt for 12 Credit Hours from the Elective Courses)",
+    "courses": [
+      {
+        "code": "AE-401",
+        "title": "Economics of Livestock Production",
+        "credits": "3(3-0)",
+        "type": "Elective"
+      },
+      {
+        "code": "AE-403",
+        "title": "Agricultural Policies of Pakistan",
+        "credits": "3(3-0)",
+        "type": "Elective"
+      },
+      {
+        "code": "DE-401",
+        "title": "Islamic Economics",
+        "credits": "3(3-0)",
+        "type": "Elective"
+      },
+      {
+        "code": "DE-403",
+        "title": "Rural Development",
+        "credits": "3(3-0)",
+        "type": "Elective"
+      },
+      {
+        "code": "ERE-401",
+        "title": "Environment and Sustainable Development",
+        "credits": "3(3-0)",
+        "type": "Elective"
+      },
+      {
+        "code": "ERE-403",
+        "title": "Management of Natural Resources",
+        "credits": "3(3-0)",
+        "type": "Elective"
+      },
+      {
+        "code": "MAB-401",
+        "title": "International Trade",
+        "credits": "3(3-0)",
+        "type": "Elective"
+      },
+      {
+        "code": "MAB-403",
+        "title": "Consumer Behaviour",
+        "credits": "3(3-0)",
+        "type": "Elective"
+      }
+    ]
+  },
+  {
+    "name": "List of Courses (M.Sc. Economics)",
+    "courses": [
+      {
+        "code": "Eco-701",
+        "title": "Microeconomics-I",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-702",
+        "title": "Microeconomic-II",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-703",
+        "title": "Macroeconomics-I",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-704",
+        "title": "Macroeconomics-II",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-705",
+        "title": "Economic Statistics",
+        "credits": "2(2-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-706",
+        "title": "Econometrics-I",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-707",
+        "title": "Econometrics-II",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-708",
+        "title": "Economic Development",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-709",
+        "title": "Public Finance",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-710",
+        "title": "Benefit Cost Analysis",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-711",
+        "title": "Business Management",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-712",
+        "title": "Resource Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-713",
+        "title": "Agricultural Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-714",
+        "title": "International Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-715",
+        "title": "WTO Agreements",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-716",
+        "title": "Technical Report",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Eco-717",
+        "title": "Exit Exam",
+        "credits": "3(3-0)",
+        "type": ""
+      }
+    ]
+  },
+  {
+    "name": "Core Major Courses",
+    "courses": [
+      {
+        "code": "ARE-701",
+        "title": "Microeconomics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ARE-702",
+        "title": "Macroeconomics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ARE 703",
+        "title": "Econometrics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ARE-704",
+        "title": "Production Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      }
+    ]
+  },
+  {
+    "name": "List of Postgraduate Courses (Agricultural Economics)",
+    "courses": [
+      {
+        "code": "AE-704",
+        "title": "Mathematical Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-706",
+        "title": "Food and Agricultural Policy",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-707",
+        "title": "Project Planning and Management",
+        "credits": "3(2-1)",
+        "type": ""
+      },
+      {
+        "code": "AE-708",
+        "title": "Agricultural Growth and Poverty",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-711",
+        "title": "Supply and Demand Analysis",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-715",
+        "title": "Economy of Pakistan",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-719",
+        "title": "Special Problem",
+        "credits": "1(1-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-720",
+        "title": "Seminar",
+        "credits": "1(1-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-721",
+        "title": "Advances in Microeconomics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-722",
+        "title": "Advances in Macroeconomics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-723",
+        "title": "Advances in Econometrics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "AE-724",
+        "title": "Advances in Agricultural Policy Analysis",
+        "credits": "3(3-0)",
+        "type": ""
+      }
+    ]
+  },
+  {
+    "name": "List of Postgraduate Courses (Development Economics)",
+    "courses": [
+      {
+        "code": "DE-701",
+        "title": "Development Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-703",
+        "title": "Growth, Development and Human Resources",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-704",
+        "title": "Economics of Development Planning and Growth",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-705",
+        "title": "Islamic Economics & Development",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-706",
+        "title": "Public Finance",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-711",
+        "title": "Managerial Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-713",
+        "title": "Political Economy & Economic Development",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-715",
+        "title": "NGOs, Micro Credit Agri. Finance and Development",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-718",
+        "title": "Monetary Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-719",
+        "title": "Special Problem",
+        "credits": "1(1-0)",
+        "type": ""
+      },
+      {
+        "code": "DE-720",
+        "title": "Seminar",
+        "credits": "1(1-0)",
+        "type": ""
+      }
+    ]
+  },
+  {
+    "name": "List of Postgraduate Courses (Environmental and Resource Economics)",
+    "courses": [
+      {
+        "code": "ERE-701",
+        "title": "Economics of Land and Water Resources",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ERE-705",
+        "title": "Economics of Environment and Policy Issues",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ERE-708",
+        "title": "Resource Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ERE-709",
+        "title": "Valuation of Environmental Resources",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ERE-711",
+        "title": "Advanced Topics in Production Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ERE-712",
+        "title": "Economics of Climate Change",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ERE-714",
+        "title": "Applied Welfare Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "ERE-719",
+        "title": "Special Problem",
+        "credits": "1(1-0)",
+        "type": ""
+      },
+      {
+        "code": "ERE-720",
+        "title": "Seminar",
+        "credits": "1(1-0)",
+        "type": ""
+      }
+    ]
+  },
+  {
+    "name": "List of Postgraduate Courses (M. Phil Economics)",
+    "courses": [
+      {
+        "code": "Econ-701",
+        "title": "Microeconomics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-702",
+        "title": "Macroeconomics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-703",
+        "title": "Econometrics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-704",
+        "title": "Development Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-705",
+        "title": "Economics of Environment and Natural Resources",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-706",
+        "title": "Mathematical Economics",
+        "credits": "2(2-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-707",
+        "title": "Islamic Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-708",
+        "title": "Agricultural Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-709",
+        "title": "Labour Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-710",
+        "title": "Project Management and Evaluation",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-711",
+        "title": "International Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-712",
+        "title": "Economics of Business and Finance",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-713",
+        "title": "WTO, Globalization and Economic Integration",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-714",
+        "title": "Monetary Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-715",
+        "title": "Production Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-716",
+        "title": "Human Resource Development",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-717",
+        "title": "General Equilibrium and Welfare Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-718",
+        "title": "Urban Economics",
+        "credits": "3(3-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-719",
+        "title": "Special Problem",
+        "credits": "1(1-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-720",
+        "title": "Seminar",
+        "credits": "1(1-0)",
+        "type": ""
+      },
+      {
+        "code": "Econ-721",
+        "title": "Issues in Pakistan's Economy",
+        "credits": "3(3-0)",
+        "type": ""
+      }
+    ]
+  }
+]

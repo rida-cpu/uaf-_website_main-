@@ -1,0 +1,722 @@
+[
+  {
+    "education": "Ph.D.",
+    "specialization": "Agri. Marketing",
+    "researchAreas": "Agri. Marketing and Value chains, Entrepreneurship, Decent Work Practices",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext. 2818",
+    "email": "ghafoor@uaf.edu.pk",
+    "secondaryEmail": "ghafoor@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Abdul Ghafoor",
+    "designation": "Professor",
+    "links": [
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0000-0002-9350-9556"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=oM5xEJwAAAAJ"
+      }
+    ],
+    "id": "278",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/a81645f3-3b4b-4e35-96a1-014c39b7340e.jpeg"
+  },
+  {
+    "education": "MBA",
+    "specialization": "Finance",
+    "researchAreas": "Financial Management",
+    "address": "IBMS.",
+    "phone": "+92419201096 - Ext.",
+    "email": "m.yasin.zia@uaf.edu.pk",
+    "secondaryEmail": "yasinziamba@gmail.com",
+    "hecApprovedSupervisor": "No",
+    "name": "Mr. Muhammad Yasin Zia",
+    "designation": "Assistant Professor",
+    "id": "237",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/ef310fbb-1585-4688-a4b0-db169a82fb09.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Agribusiness Marketing",
+    "researchAreas": "Value chains, Consumer Behavior, Agribusiness, Agricultural Marketing",
+    "address": "Institute of Business Management Sciences, University of Agriculture, Faisalabad, Pakistan",
+    "phone": "+92419201096 - Ext.",
+    "email": "hammad.badar@uaf.edu.pk",
+    "secondaryEmail": "hammadbadar@hotmail.com",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Hammad Badar",
+    "designation": "Associate Professor",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Hammad-Badar"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0000-0003-2810-8956"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://pk.linkedin.com/in/dr-hammad-badar-56775230"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/229059737_Marketing_of_Agriculture_Products_in_Pakistan_Theory_and_Practice"
+      }
+    ],
+    "publications": [
+      {
+        "title": "Unravelling consumer preferences and segments: Implications for Pakistan mandarin industry development through market relocation",
+        "venue": "Land, 12 (5)",
+        "year": "2023-11-01",
+        "url": "https://www.mdpi.com/2073-445X/12/5/953"
+      },
+      {
+        "title": "Consumer demand for aflatoxin-free raw milk in Pakistan",
+        "venue": "The Journal of Animal and Plant Sciences, 33 (1)",
+        "year": "2023-02-03",
+        "url": "https://thejaps.org.pk/docs/2023/01/15.pdf"
+      },
+      {
+        "title": "Environmental factors and its influence on human health in BRICS: Implications for human development",
+        "venue": "Environmental Science and Pollution Research, 30 (9)",
+        "year": "2023-11-03",
+        "url": "https://link.springer.com/article/10.1007/s11356-022-23678-2"
+      },
+      {
+        "title": "Consumer demand for aflatoxin-free raw milk in Pakistan",
+        "venue": "Journal of Animal & Plant Sciences, 33 (1)",
+        "year": "2023-12-18",
+        "url": "https://www.thejaps.org.pk/docs/2023/01/15.pdf"
+      },
+      {
+        "title": "Environmental factors and its influence on human health in BRICS: implications for human development",
+        "venue": "Environmental Science and Pollution Research, 30 (9)",
+        "year": "2024-01-07",
+        "url": "https://link.springer.com/article/10.1007/s11356-022-23678-2"
+      },
+      {
+        "title": "An assessment of consumer preferences for fresh potatoes in Punjab, Pakistan.",
+        "venue": "Pakistan Journal of Agricultural Sciences, 53 (3)",
+        "year": "2020-06-08",
+        "url": ""
+      },
+      {
+        "title": "Farm productivity and social sustainability in formalized value chain governance: the case of the potato industry in Pakistan",
+        "venue": "Renewable Agriculture and Food Systems, 38 (e52)",
+        "year": "2023-12-27",
+        "url": "https://www.cambridge.org/core/journals/renewable-agriculture-and-food-systems/article/farm-productivity-and-social-sustainability-in-formalized-value-chain-governance-the-case-of-the-potato-industry-in-pakistan/242441FE85C4DC6A87A3AB5059A4CA44"
+      },
+      {
+        "title": "Similarities and differences in consumer value preferences for Kinnows (Mandarin) in major cities of Pakistan",
+        "venue": "Pakistan Journal of Agricultural Sciences, 58 (6)",
+        "year": "2022-01-16",
+        "url": "https://www.pakjas.com.pk/TableOfContents"
+      },
+      {
+        "title": "Consumer value preferences for fresh tomatoes in major cities of Pakistan",
+        "venue": "Pakistan Journal of Agricultural Sciences, 58 (1)",
+        "year": "2021-01-11",
+        "url": "https://www.pakjas.com.pk/TableOfContents"
+      },
+      {
+        "title": "Socio-economic determinants of consumers’ buying decision towards packed milk: insights from field survey of Faisalabad",
+        "venue": "Pakistan Journal of Agricultural Sciences, 59 (6)",
+        "year": "2022-12-30",
+        "url": "https://www.pakjas.com.pk/TableOfContents"
+      },
+      {
+        "title": "Analyzing export competitiveness of major fruits and vegetables of Pakistan: An application of revealed comparative advantage indices",
+        "venue": "Pakistan Journal of Agricultural Sciences, 58 (2)",
+        "year": "2021-04-18",
+        "url": "https://www.pakjas.com.pk/TableOfContents"
+      },
+      {
+        "title": "Consumer segments and value preferences for tomatoes in Pakistan",
+        "venue": "The Journal of Animal and Plant Sciences, 31 (1)",
+        "year": "2021-02-20",
+        "url": "https://thejaps.org.pk/docs/v-31-01/25.pdf"
+      },
+      {
+        "title": "Dynamics of mango value chains in Pakistan.",
+        "venue": "Pakistan Journal of Agricultural Sciences, 56 (2)",
+        "year": "2019-06-30",
+        "url": "https://www.pakjas.com.pk"
+      },
+      {
+        "title": "Capturing consumer preferences for value chain improvements in the mango industry of Pakistan",
+        "venue": "International Food and Agribusiness Management Review, 18 (4)",
+        "year": "2015-09-01",
+        "url": "https://cdn.wildapricot.com/196137/resources/Documents/v18i3/Badar-Collins.pdf?version=1447096919000&Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vY2RuLndpbGRhcHJpY290LmNvbS8xOTYxMzcvcmVzb3VyY2VzL0RvY3VtZW50cy92MThpMy9CYWRhci1Db2xsaW5zLnBkZj92ZXJzaW9uPTE0NDcwOTY5MTkwMDAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NDU5MDM1NzF9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiMC4wLjAuMC8wIn19fV19&Signature=Xocqv4KbTtAN1-TUtMW17RPl1FHxDwMyDK-ms4WMEcOqHnXuQbyNE7y3Pt1fcoAD~9sNAUTO8FKJ5jUApxA3Tc69QmwkAz8Xvk2HeQ0UU8C8iFymYoNQ-9cijWm-Gp-wm3Vy8zwCr7gkWnc88f3BEBcLydtiagwcAw9ghDncC2~acjMT8iDoQk2sojZRV1BeokMBOMj1pWtZCN5MvdraBG5iFhAdek8HjqKDCjJj5PlnjYi8MKw4Pem9Vzbe3UMysKrzVu2TIzxrToutj2lGnx0apJQavGOJkzURV619fcey5v9M8V1kOOiYMD40YW6qMcbjO2WmQcbjcNk1FNhd4w__&Key-Pair-Id=K27MGQSHTHAGGF"
+      },
+      {
+        "title": "An empirical estimation of the factors affecting demand and supply of poultry meat",
+        "venue": "Pakistan Veterinary Journal, 30 (3)",
+        "year": "2010-04-22",
+        "url": "https://www.pvj.com.pk/pdf-files/30_3/172-174.pdf"
+      },
+      {
+        "title": "Mango value preferences of consumers in Pakistan",
+        "venue": "The 29th International Horticulture Congress (IHC) - International Society for Horticultural Science - Brisbane, Australia",
+        "year": "2014-08-18",
+        "url": "https://www.actahort.org/books/1120/1120_68.htm"
+      },
+      {
+        "title": "Capturing consumer value preferences for value chain improvements in mango industry of Pakistan",
+        "venue": "24 IFAMA Symposium - International Food and Agribusiness Management Association (IFAMA) - Cape Town, South Africa",
+        "year": "2014-06-16",
+        "url": "https://cdn.wildapricot.com/196137/resources/files/2014-Conference/1009.pdf?version=1480707015000&Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vY2RuLndpbGRhcHJpY290LmNvbS8xOTYxMzcvcmVzb3VyY2VzL2ZpbGVzLzIwMTQtQ29uZmVyZW5jZS8xMDA5LnBkZj92ZXJzaW9uPTE0ODA3MDcwMTUwMDAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NDU5OTQ0MzZ9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiMC4wLjAuMC8wIn19fV19&Signature=IDrBBcwL3zxhur4pyuhZGNmnqx51eWgQ0prKb9pm5RSEFeqpmMEHdNamTi0ISBgQdi4JALtPhFRR3cWHmExA0BVk4KmtRs8DEV5Q-CAFglYd6gmYS-yl5ljuUbDZBvVCotgpOwAbIuZKTUxuCtEBAhhET8iYVEXM7SjvFwZ05JtuLnX5hiIzTlsUZbghuCPrVb6BTziZMFvzibD663EpABMIG5RdpmEVrac-90MJmT7kWdRV7lbsz2m4AU0gZJsUhLbC2TuuTtsSt-i7cp2GN1Y18vOgOgsLemmBBUbK0VaIQR4bEiU1d6JgpICEpRtUNa1JGuA9Q~4yuWsNtM3DEg__&Key-Pair-Id=K27MGQSHTHAGGF"
+      },
+      {
+        "title": "Sustainable mango Industry development in Pakistan: a value chain perspective",
+        "venue": "25th IFAMA Symposium - International Food and Agribusiness Management Association (IFAMA) - Minneapolis, USA",
+        "year": "2015-06-15",
+        "url": "https://www.ifama.org/2015-Symposium"
+      },
+      {
+        "title": "Comparing growers’ sustainable agricultural practices under different value chain governance structures: Evidence from potato industry in Pakistan. Published in the abstract book of the",
+        "venue": "International Food and Agribusiness Management Association (IFAMA) 24th World Conference - International Food and Agribusiness Management Association (IFAMA) - Almeria, Spain",
+        "year": "2024-06-17",
+        "url": "https://www.ifama.org/2024-Almeria-Spain"
+      },
+      {
+        "title": "Mango value preferences of consumers in Pakistan",
+        "venue": "The 29th International Horticulture Congress (IHC) - International Society for Horticultural Science - Brisbane, Australia",
+        "year": "2014-08-18",
+        "url": "https://www.actahort.org/books/1120/1120_68.htm"
+      },
+      {
+        "title": "Does value chain governance affect food loss and growers’ economic performance? Evidence from potato industry in Pakistan",
+        "venue": "E TIPU IFAMA 2023 WORLD CONFERENCE - International Food and Agribusiness Management Association (IFAMA) - New Zealand",
+        "year": "2023-06-18",
+        "url": "https://cdn.wildapricot.com/196137/resources/Documents/IFAMA%202023/symposium_schedule_jun17.pdf?version=1687037192000&Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vY2RuLndpbGRhcHJpY290LmNvbS8xOTYxMzcvcmVzb3VyY2VzL0RvY3VtZW50cy9JRkFNQSUyMDIwMjMvc3ltcG9zaXVtX3NjaGVkdWxlX2p1bjE3LnBkZj92ZXJzaW9uPTE2ODcwMzcxOTIwMDAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NDU5OTU2NjV9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiMC4wLjAuMC8wIn19fV19&Signature=RIpR89LS9XbNHagh~PSyh6NxsO6yA9XhfbR9hnre4Dwh16dHNEw9tF-EqNase6ZjMnYT84EG2e1Ac1TD4bavf0BTUsq99LLYuQKI7jM0A3y-s-Tc0IOVXX6WSJ8W3U66baQs5L3Z3isB1F8yvvpPYwW4QZTT94aacDbfECJk0bjpfQL1eX5O8sIN4Kq33ot5U3jB2QysUQGNJc8ev1eKogoR6IsN4BfUeKbu18aGRgLR4F3a7fxRj~ycLWtOJu8MC0BqqDA5uNYBi9Zjue2KWCsjnBnyjlnFsaxhf0H8YbtdHbqdfOuqf-fRqTmEHAQ8awqhhlJO~O3Wyg0hD2vtuA__&Key-Pair-Id=K27MGQSHTHAGGF"
+      },
+      {
+        "title": "Marketing of Agricultural Products in Pakistan: Theory & Practice",
+        "venue": "Higher Education Commission of Pakistan",
+        "year": "2011-05-24",
+        "url": ""
+      },
+      {
+        "title": "Marketing of Agricultural Products in Pakistan: Theory & Practice",
+        "venue": "Higher Education Commission of Pakistan",
+        "year": "2023-10-24",
+        "url": ""
+      },
+      {
+        "title": "Marketing of Agricultural Products in Pakistan: Theory & Practice",
+        "venue": "Higher Education Commission of Pakistan",
+        "year": "2023-11-01",
+        "url": ""
+      },
+      {
+        "title": "Marketing of Agricultural Products in Pakistan: Theory & Practice",
+        "venue": "Higher Education Commission of Pakistan",
+        "year": "2011-05-30",
+        "url": ""
+      },
+      {
+        "title": "Marketing of Agricultural Products in Pakistan: Theory & Practice",
+        "venue": "Higher Education Commission of Pakistan",
+        "year": "2011-12-30",
+        "url": "https://www.researchgate.net/publication/229059737_Marketing_of_Agriculture_Products_in_Pakistan_Theory_and_Practice"
+      }
+    ],
+    "id": "234",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/7a7bb013-8e84-4f15-9168-07f05f91e197.png"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Marketing",
+    "researchAreas": "Pricing, Agribusiness, Policy Analysis, Strategy development",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext. 2818",
+    "email": "waseem@uaf.edu.pk",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Waseem Ahmad",
+    "designation": "Associate Professor",
+    "id": "239",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/18975a45-2506-4cf3-be01-a32b6369b2e5.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Finance",
+    "researchAreas": "Financial Management, Investment and Portfolio Management, International Finance, Behavriol Finance, Financial Econometrics, Financial Laws, Corporate Finance, Money and Banking, Economics of Emerging Economies. Asset Pricing and Volatility Modelling,",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "kashif.hamid@uaf.edu.pk",
+    "secondaryEmail": "kashif.boparai@gmail.com",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Kashif Hamid",
+    "designation": "Assistant Professor",
+    "id": "268",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/87660656-867b-41c1-a86b-70ed477d9b06.png"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "International Trade, Marlke",
+    "researchAreas": "Agricultural Value Chains, Functioning of Agricultural Markets, International Trade, FDI, Consumer Behavior",
+    "address": "IBMS",
+    "phone": "+92419201096 - Ext.",
+    "email": "burhan.ahmad@uaf.edu.pk",
+    "secondaryEmail": "nmbuaf@gmail.com",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Burhan Ahmad",
+    "designation": "Associate Professor",
+    "id": "238",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/a82a46f7-d3cd-450d-9d3c-f3eaac619a8b.jpeg"
+  },
+  {
+    "education": "M. Sc.",
+    "specialization": "Computer Sciences",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext. 1111",
+    "email": "zshangoreja@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Mr. Zeeshan Goreja",
+    "designation": "Lecturer",
+    "id": "98",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/ee126e00-6ef2-48cf-9738-24e527c12e39.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "yawar@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Yawar Abbas",
+    "designation": "Assistant Professor",
+    "id": "272",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/195ba87b-af99-4388-85db-87ceaaf23cf1.jpeg"
+  },
+  {
+    "education": "M. Phil.",
+    "specialization": "Human Resource Management",
+    "researchAreas": "talent acquisition & retention, remote working",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "sanasaleemibms@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Ms. Sana Saleem",
+    "designation": "Lecturer",
+    "id": "275",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/69dfbe7f-8a93-448b-9761-fd05fae17e86.jpg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Management Sciences",
+    "researchAreas": "Supply Chain Management, Total Quality Management, Operations Management, Sustainability, Fuzzy Set Theory, Multi-Criteria Decision Making Methods",
+    "address": "Institute of Business Management Sciences",
+    "phone": "+92419201096 - Ext.",
+    "email": "muhammad.nazam@uaf.edu.pk",
+    "secondaryEmail": "muhammad.nazam@uaf.edu.pk",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Muhammad Nazam",
+    "designation": "Associate Professor",
+    "publications": [
+      {
+        "title": "Modeling the key barriers of knowledge management adoption in sustainable supply chain",
+        "venue": "Journal of Enterprise Information Management, 33 (5)",
+        "year": "2020-12-03",
+        "url": "https://www.emerald.com/insight/content/doi/10.1108/JEIM-09-2019-0271/full/html"
+      },
+      {
+        "title": "Achieving textile supply chain reliability through risk mitigation: a stakeholdersperspective",
+        "venue": "THE JOURNAL OF THE TEXTILE INSTITUTE, ()",
+        "year": "2023-04-18",
+        "url": "https://www.tandfonline.com/doi/epdf/10.1080/00405000.2023.2201033?needAccess=true"
+      },
+      {
+        "title": "Devising a mechanism for analyzing the barriers of blockchain adoption in the textile supply chain: A sustainable business perspective",
+        "venue": "Sustainability, 14 (23)",
+        "year": "2022-12-03",
+        "url": ""
+      },
+      {
+        "title": "Impact of using information and communication technology and renewable energy on health expenditure: A case study from Pakistan",
+        "venue": "Energy, 204 ()",
+        "year": "2020-08-01",
+        "url": ""
+      },
+      {
+        "title": "Modeling supply chain sustainability-related risks and vulnerability: Insights from the textile sector of Pakistan",
+        "venue": "Autex Research Journal, 22 (1)",
+        "year": "2021-05-06",
+        "url": "https://www.degruyter.com/document/doi/10.2478/aut-2021-0008/html"
+      },
+      {
+        "title": "Does stakeholder pressure matters in adopting sustainable supply chain initiatives? Insights from agro-based processing industry",
+        "venue": "Sustainability, 13 (13)",
+        "year": "2021-06-29",
+        "url": "https://www.mdpi.com/2071-1050/13/13/7278"
+      },
+      {
+        "title": "Developing an interplay among the psychological barriers for the adoption of industry 4.0 phenomenon",
+        "venue": "PLOS One, 16 (8)",
+        "year": "2021-08-02",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255115"
+      },
+      {
+        "title": "Impact of green trust and green perceived quality on green purchase intentions: A moderation study",
+        "venue": "Environment, Development and Sustainability, 23 (9)",
+        "year": "2021-09-01",
+        "url": "https://link.springer.com/article/10.1007/s10668-020-01219-6"
+      },
+      {
+        "title": "The empirical investigation between ethical leadership and knowledge-hiding behavior in financial service sector: a moderated-mediated model",
+        "venue": "Frontiers in Psychology, 12 ()",
+        "year": "2023-11-01",
+        "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.798631/full"
+      },
+      {
+        "title": "Does a greener supply chain lead to enhance organizational performance? Insights from the textile sector of Pakistan",
+        "venue": "Industria Textila, 73 (3)",
+        "year": "2023-11-01",
+        "url": ""
+      },
+      {
+        "title": "Do transportation taxes promote pro-environmental behaviour? An empirical investigation",
+        "venue": "Environmental Science and Pollution Research, 30 (13)",
+        "year": "2022-12-19",
+        "url": "https://link.springer.com/article/10.1007/s11356-022-24606-0"
+      }
+    ],
+    "id": "273",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/e4d7dd0c-200d-461c-af6b-f66fee60d0e6.jpeg"
+  },
+  {
+    "education": "M. Sc.",
+    "specialization": "Agricultural Marketing",
+    "researchAreas": "Agribusiness, Agricultural Marketing, Agri. Supply Chains Management and Agri. Value Chains Management",
+    "address": "IBMS",
+    "phone": "+92419201096 - Ext.",
+    "email": "",
+    "secondaryEmail": "a_adni@hotmail.com",
+    "hecApprovedSupervisor": "No",
+    "name": "Mr. Adnan Adeel",
+    "designation": "Lecturer",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Adnan-Adeel?ev=hdr_xprf&_sg=HJBOz8nN9VEOI3pTvMXN4kVXzVRN5hWsllfAmE6jI5L9PPyXUS0EMHv0D4z-1OvIlLXuD_SvgCD5fh25_86Xzx1W&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImxvZ2luIiwicGFnZSI6ImhvbWUiLCJwcmV2aW91c1BhZ2UiOiJqb2JPdmVydmlldyIsInBvc2l0aW9uIjoiZ2xvYmFsSGVhZGVyIn19"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=_64IF0kAAAAJ&hl=en"
+      }
+    ],
+    "id": "276",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/014f5ffd-4032-40d3-a401-b785cae14614.png"
+  },
+  {
+    "education": "MS",
+    "specialization": "Agricultural Economics",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "asif.maqbool@uaf.edu.pk",
+    "secondaryEmail": "asifmaqbool2002@gmail.com",
+    "hecApprovedSupervisor": "No",
+    "name": "Mr. Asif Maqbool",
+    "designation": "Lecturer",
+    "publications": [
+      {
+        "title": "Factors Affecting Cotton Yield: A case study of Sargodha (Pakistan)",
+        "venue": "Journal of Agriculture and Social Sciences. University of Agriculture, Faisalabad., ()",
+        "year": "2005-04-27",
+        "url": ""
+      },
+      {
+        "title": "Use of the ARIMA model for forecasting wheat area and production in Pakistan",
+        "venue": "Journal of Agriculture and Social Sciences. University of Agriculture, Faisalabad., 1 (2)",
+        "year": "2025-04-26",
+        "url": ""
+      },
+      {
+        "title": "Marketing Of Commercial poultry in Faisalabad City(Pakistan)",
+        "venue": "Journal of Agriculture and Social Sciences. University of Agriculture, Faisalabad., ()",
+        "year": "2005-04-27",
+        "url": ""
+      },
+      {
+        "title": "Improving vegetable production through technical efficiency",
+        "venue": "Proceedings of the Conference on Productivity and Growth in Agriculture: Strategies and Interventions, 6-7 December, 2006, Organized by The Faculty of Agriculural Economics and Rural Sociology, University of Agriculture, Faisalabad. - - University of Agriculture, Faisalabad",
+        "year": "2006-04-27",
+        "url": ""
+      }
+    ],
+    "id": "549",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/648a2b60-2822-464a-ac8f-612ab614ffb4.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "m.ashraf@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Muhammad Usman Ashraf",
+    "designation": "Lecturer",
+    "id": "277",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/82d36cf0-1ad9-45f6-bf59-1100c0bc5b68.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "researchAreas": "Dualism of governance, leadership, performance outcomes, governance adaptation, inter-organizational collaborations, organizational transformation, sustainability transformation",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "yousaf.malik@uaf.edu.pk",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Muhammad Yousaf Malik",
+    "designation": "Lecturer",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Muhammad-Malik-72?ev=hdr_xprf"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0000-0001-8310-4646"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?hl=en&user=k_OTodoAAAAJ"
+      }
+    ],
+    "publications": [
+      {
+        "title": "Understanding variations of governmentality and governance structures at the project level in project-based organizations",
+        "venue": "International Journal of Managing Projects in Business, 17 (4/5)",
+        "year": "2024-08-06",
+        "url": ""
+      },
+      {
+        "title": "Financial Efficiency and Its Impact on Renewable Energy Demand and CO2 Emissions: Do Eco-Innovations Matter for Highly Polluted Asian Economies?",
+        "venue": "Sustainability, 14 (17)",
+        "year": "2022-09-02",
+        "url": "https://www.mdpi.com/2071-1050/14/17/10950"
+      },
+      {
+        "title": "China Pakistan Economic Corridor (CPEC)- Governance Encounters and Current Advances",
+        "venue": "Journal of Social & Organizational Matters, 3 (2)",
+        "year": "2024-06-30",
+        "url": ""
+      },
+      {
+        "title": "Devising a Mechanism for Analyzing the Barriers of Blockchain Adoption in the Textile Supply Chain: A Sustainable Business Perspective",
+        "venue": "Sustainability, 14 (23)",
+        "year": "2022-12-03",
+        "url": "https://www.mdpi.com/2071-1050/14/23/16159"
+      },
+      {
+        "title": "Impact of High Performance Work Systems on Organizational Performance: A Case of Banking Sector of Pakistan",
+        "venue": "International Journal of Asian Business and Information Management, 11 (4)",
+        "year": "2020-11-01",
+        "url": "https://www.igi-global.com/article/impact-of-high-performance-work-systems-on-organizational-performance/267992"
+      },
+      {
+        "title": "Impact of transformational leadership on organizational innovation: Telecommunication sector of Pakistan",
+        "venue": "Business and Economic Research, 6 (2)",
+        "year": "2016-11-17",
+        "url": "https://www.macrothink.org/journal/index.php/ber/article/view/10140"
+      },
+      {
+        "title": "ASSESSING TRAINING NEEDS OF FARMERS IN PAKISTAN: A CASE OF FARMER FIELD SCHOOLS (FRUIT AND VEGETABLE PROJECT) IN TEHSIL RAWALPINDI",
+        "venue": "J. Glob. Innov. Agric. Soc. Sci, 4 (4)",
+        "year": "2016-09-17",
+        "url": "https://jgiass.com/uploads/issue_papers/107_paper.pdf"
+      },
+      {
+        "title": "Square Peg in a Round Hole: When the Transformational Leadership Style of Project Managers is Unappreciated",
+        "venue": "Engineering Management Journal, ()",
+        "year": "2025-08-06",
+        "url": "https://doi.org/10.1080/10429247.2025.2534817"
+      },
+      {
+        "title": "Horses for Courses: Examining the Aptness of Leadership and Structures for Enhanced Performance in Liberal Governmentality",
+        "venue": "Project Management Journal, ()",
+        "year": "2025-09-18",
+        "url": "https://journals.sagepub.com/doi/10.1177/87569728251374593"
+      },
+      {
+        "title": "Green Taxation and Sustainable GDP Growth in Emerging Economies: An Empirical Analysis",
+        "venue": "Journal of Business Insight and Innovation, 5 (5)",
+        "year": "2026-12-08",
+        "url": "https://insightfuljournals.com/index.php/JBII/article/view/206"
+      },
+      {
+        "title": "One man’s meat is another man’s poison: Assessing the role of variations in project managers’ leadership and structures on the relationship between neoliberal governmentality and project performance",
+        "venue": "International Journal of Information Systems and Project Management, 14 (4)",
+        "year": "2026-01-15",
+        "url": "https://aisel.aisnet.org/ijispm/vol14/iss4/5/"
+      },
+      {
+        "title": "Assessing training needs of farmers in Pakistan: a case of farmer field schools (fruit and vegetable project) in Tehsil Rawalpindi",
+        "venue": "Journal of Global Innovations in Agricultural Sciences, 4 (4)",
+        "year": "2016-12-09",
+        "url": "https://d1wqtxts1xzle7.cloudfront.net/enriched-banner/764a0e35-9150-4ed0-8a1d-36478b7ae6c9.pdf?response-content-disposition=inline%3B+filename%3D%22Assessing_Training_Needs_of_Farmers_in_P.pdf%22%3B+filename*%3DUTF-8%27%27Assessing_Training_Needs_of_Farmers_in_P.pdf&Expires=1796762332&Signature=FesX-1vpoO9jOWHILk52XSIpIg4IG8LAXKBNzjG3nlFdo5xOxh62md0STzLOkvof~Zkon-4HIRV~UvEv-Sz5FIMSY8eEugL8y~4hY5vINp6h2Pq7Lfe1Yowo3681ZgpiU0ZVCWQuId4-Gfk3W6Rs6RGOHBeTQ~1eMggcfoNS6grT1iiB8hS0s3aHG8oouV0kiwgWYVLh5vVnRD-uGbQmsaBBZ7BH1ApSbNHd20tjoS7jKgIHXL0p3hqkPfJKRFnj3bfBNOizJYRwgeEeS5oyB4MxurcKRNkeG1QCMBZ4c0l9xz~e5~5w7V381ETQ1L-D-MnWijS3dBbKZ28L~kaABA__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA"
+      },
+      {
+        "title": "Ali, A., & Malik, M. Y. (2018, April 3–4). Impact of transformational and transactional leadership styles on performance management in public sector universities of Pakistan. Abstract printed in the proceedings of the 1st International Conference on Management and Commerce. University of Sialkot.",
+        "venue": "1st International Conference on Management and Commerce - - University of Sialkot",
+        "year": "2018-04-04",
+        "url": ""
+      }
+    ],
+    "id": "279",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/95529356-d21c-4348-af89-66151dd42392.png"
+  },
+  {
+    "education": "Ph.D.",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "sahar.munir@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Sahar Munir",
+    "designation": "Lecturer",
+    "id": "274",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/ccaf1b6f-38bf-4a15-a687-cf5fe3739c8f.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Finance (Financial Economics)",
+    "researchAreas": "Finance (Financial Economics), Sustainability (Environmental Economics), FinTech, Renewable Energy, Natural Resources",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "Muhammad.hafeez@uaf.edu.pk",
+    "secondaryEmail": "hafeez_86@hotmail.com",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Muhammad Hafeez",
+    "designation": "Assistant Professor",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Muhammad-Hafeez-9?ev=hdr_xprf"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?hl=en&user=fN9pUEQAAAAJ"
+      }
+    ],
+    "id": "235",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/3cb45f45-f5ea-4a8b-9041-92837e772655.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "HRM",
+    "researchAreas": "Organizational Behavior, Leadership, expatriate, cultural adjustment, work engagement, political skill",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "asia.rafiq@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Asia Rafiq",
+    "designation": "Assistant Professor",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/dr-asia-rafiq-40a67864/"
+      }
+    ],
+    "id": "236",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/d1d54bea-b836-451f-a607-ddc9a4601b09.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "dr.rrashid@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Robina Rashid",
+    "designation": "Assistant Professor",
+    "id": "271",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/1017d8af-1581-4ea6-96a6-7fa46a69b937.jpeg"
+  },
+  {
+    "education": "MS",
+    "specialization": "HRM",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "Fakhar.alam@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Mr. Fakhar Alam",
+    "designation": "Lecturer",
+    "id": "270",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/adf857db-cb3c-4c3a-a59f-6a58ad95aec2.png"
+  },
+  {
+    "education": "MS",
+    "specialization": "HRM",
+    "researchAreas": "Leadership, Performance, Sustainability, Training",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "",
+    "secondaryEmail": "noreenayesha480@yahoo.com",
+    "hecApprovedSupervisor": "No",
+    "name": "Ms. Ayesha Noreen",
+    "designation": "Lecturer",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Ayesha-Noreen-16?ev=hdr_xprf"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/my-orcid?orcid=0009-0002-1430-653X"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=Y49YYMcAAAAJ&hl=en"
+      }
+    ],
+    "id": "659",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/d3abff8f-0883-4c58-b587-52427bc94cce.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Management",
+    "researchAreas": "HR, Project Management, Engineering Project Management, Renewable Energy, Sustainability, FinTech",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Ahras Rashid",
+    "designation": "Lecturer",
+    "id": "660",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/37327423-de6f-479f-bd83-beb837ced275.jpeg"
+  },
+  {
+    "education": "MS",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "mubashra.saman@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Ms. Mubashra Saman",
+    "designation": "Lecturer",
+    "id": "661",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/e3771e53-4a23-462a-8f32-c3ceff7c2776.jpeg"
+  },
+  {
+    "education": "MS",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "khadija.yasen@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Ms. Khadija Yaseen",
+    "designation": "Lecturer",
+    "id": "662",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/590d84b3-a847-46ce-97c3-83c58e7e0ef8.png"
+  },
+  {
+    "education": "MS",
+    "specialization": "Marketing",
+    "address": "IBMS",
+    "phone": "+92419200161 - Ext.",
+    "email": "amen.fiaz@uaf.edu.pk",
+    "secondaryEmail": "amen.fiaz2@gmail.com",
+    "hecApprovedSupervisor": "No",
+    "name": "Ms. Amen Fiaz",
+    "designation": "Lecturer",
+    "id": "663",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/9045d661-41fd-4911-8024-f48dbfd6c591.jpeg"
+  }
+]

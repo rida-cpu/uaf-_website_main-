@@ -1,0 +1,108 @@
+{
+  "leader": {
+    "education": "MBA",
+    "address": "Vice Chancellor Office, University of Agriculture, Faisalabad.",
+    "phone": "+92419200161 - Ext. 2002",
+    "email": "tassduq.shahbaz@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "id": "306",
+    "name": "Mr. Tassduq Shabaz",
+    "designation": "Deputy Registrar / Director",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/b188740c-7595-4831-aa7a-4aa50b67d78b.jpg",
+    "biography": "UAF lists Mr. Tassduq Shabaz in the Directorate of Human Resource as Deputy Registrar / Director."
+  },
+  "staff": [
+    {
+      "education": "M. Sc.",
+      "specialization": "Mass Communication",
+      "address": "Office of the Human Resource, University of Agriculture, Faisalabad - 38040, Pakistan",
+      "phone": "+92419201747 - Ext. 2105",
+      "email": "hroffice@uaf.edu.pk",
+      "secondaryEmail": "dre@uaf.edu.pk",
+      "hecApprovedSupervisor": "No",
+      "id": "44",
+      "name": "Mr. Rashid Iqbal",
+      "designation": "Deputy Registrar",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/cc014b99-b143-459f-b2d4-b6ac491a77e2.jpeg"
+    },
+    {
+      "education": "BA",
+      "address": "Directorate of Human Resource (Personnel Section)",
+      "phone": "+92419201745 - Ext. 2144",
+      "email": "selectionboard@uaf.edu.pk",
+      "secondaryEmail": "altafpsuaf@gmail.com",
+      "hecApprovedSupervisor": "No",
+      "id": "391",
+      "name": "Mr. Altaf Hussain",
+      "designation": "Admin Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/90f7c083-ecf3-439f-9433-0635fa5d6218.jpeg"
+    },
+    {
+      "education": "BA",
+      "specialization": "General Group",
+      "address": "Directorate of Human Resource (Personnel Section)",
+      "phone": "+92419200161 - Ext. 2127",
+      "email": "personnel.ps5@uaf.edu.pk",
+      "secondaryEmail": "ghulamrsooluaf@yahoo.com",
+      "hecApprovedSupervisor": "No",
+      "id": "393",
+      "name": "Mr. Ghulam Rasool",
+      "designation": "Admin Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/48448a57-9ebd-4648-8a94-1fca582d16a0.jpeg"
+    },
+    {
+      "education": "M. Phil.",
+      "specialization": "Education",
+      "address": "Establishment Section, Directorate of HR",
+      "phone": "+92419200161 - Ext. 2106",
+      "email": "saleem.malik@uaf.edu.pk",
+      "secondaryEmail": "dre@uaf.edu.pk",
+      "hecApprovedSupervisor": "No",
+      "id": "744",
+      "name": "Mr. Muhammad Saleem",
+      "designation": "Assistant Registrar",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/4a076e23-6a57-4f97-a371-d7167e3ba18c.jpeg"
+    },
+    {
+      "education": "M. Phil.",
+      "specialization": "M.Phil Chemistry",
+      "address": "Office of Controller Examinations University of Agriculture Faisalabad",
+      "phone": "+92419200161 - Ext. 2301",
+      "email": "abdulrehman545@uaf.edu.pk",
+      "secondaryEmail": "abdulrehman.roy973@gmail.com",
+      "hecApprovedSupervisor": "No",
+      "id": "864",
+      "name": "Mr. Muhammad Abdul Rehman",
+      "designation": "Research Assistant",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/0ec193df-f216-45e6-81c4-f3aad79ccab5.jpg"
+    },
+    {
+      "education": "M. Sc.",
+      "specialization": "Computer Science",
+      "address": "Office of the Human Resource, University of Agriculture, Faisalabad - 38040, Pakistan.",
+      "phone": "+92419201744 - Ext. 2102",
+      "email": "dr_personnel@uaf.edu.pk",
+      "hecApprovedSupervisor": "No",
+      "id": "42",
+      "name": "Mr. Muhammad Umar",
+      "designation": "Deputy Registrar",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/cfc87dac-bba6-4014-92c4-79a73c5eac6b.jpeg"
+    },
+    {
+      "education": "BA",
+      "specialization": "Receipts and Payments,, Store purchase receipts system, Financial assets’ management, Fixed assets’ management, • Fully fluent in ERP management system Sage 300",
+      "address": "Office of Research, Innovation Commercialization, UAF",
+      "phone": "+92419200161 - Ext. 3603",
+      "email": "usman@uaf.edu.pk",
+      "secondaryEmail": "ranausman2004@yahoo.com",
+      "hecApprovedSupervisor": "No",
+      "id": "646",
+      "name": "Mr. Muhammad Usman",
+      "designation": "Account Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/3cfa6b22-5046-4a3e-8ace-be8d73e8010f.png"
+    }
+  ],
+  "phone": "+92 41 9201855",
+  "address": "University of Agriculture, Agriculture University Road, Faisalabad, Pakistan 38000",
+  "hours": "Monday to Friday, 8:00 AM to 4:00 PM"
+}

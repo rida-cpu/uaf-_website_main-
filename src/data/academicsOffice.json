@@ -1,0 +1,50 @@
+{
+  "leader": {
+    "education": "Ph.D.",
+    "specialization": "Veterinary Pathology",
+    "address": "Department of Pathology, Faculty of Veterinary Science, University of Agriculture, Faisalabad",
+    "phone": "+92419200161 - Ext. 3106",
+    "email": "dr.shafia.gul@uaf.edu.pk",
+    "secondaryEmail": "drshafia66@yahoo.com",
+    "hecApprovedSupervisor": "Yes",
+    "researchAreas": "Epidemiology of zoonotic diseases.",
+    "id": "shafia-tehseen-gul",
+    "name": "Dr. Al-Hafizah Shafia Tehseen Gul",
+    "designation": "Director Academics & Teaching Resource Centre",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/f18f8c67-aa09-41b7-9113-3481e1fe0c32.jpg",
+    "biography": "Director appointment announced by UAF in May 2025. Her academic appointment is Associate Professor in the Department of Pathology."
+  },
+  "staff": [
+    {
+      "education": "Ph.D.",
+      "specialization": "Agricultural Extension",
+      "address": "Institute Of Agri. Extension, Education & Rural Development, University Of Agriculture, Faisalabad",
+      "phone": "+92419200161 - Ext. 3402",
+      "email": "sabirsattar@uaf.edu.pk",
+      "secondaryEmail": "raosabirsattar@gmail.com",
+      "hecApprovedSupervisor": "No",
+      "links": [
+        {
+          "label": "ResearchGate",
+          "url": "https://www.researchgate.net/profile/Rao-Sabir-Sattar?ev=hdr_xprf"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/dr-rao-sabir-sattar-a9a18832/"
+        },
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=QO7RjhgAAAAJ&hl=en"
+        }
+      ],
+      "id": "rao-sabir-sattar",
+      "name": "Dr. Rao Sabir Sattar",
+      "designation": "Additional Director Academics",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/fffa9da6-a83b-413c-ad2f-fccf66f18cca.png",
+      "biography": "UAF reported his role as Additional Director Academics in its coverage of an administrative training event. His academic appointment is Assistant Professor at the Institute of Agricultural Extension, Education and Rural Development."
+    }
+  ],
+  "phone": "+92 41 9200161-70",
+  "address": "University of Agriculture, Agriculture University Road, Faisalabad, Pakistan 38000",
+  "hours": "Monday to Friday, 8:00 AM to 4:00 PM"
+}

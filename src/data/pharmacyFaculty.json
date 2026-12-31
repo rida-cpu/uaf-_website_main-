@@ -1,0 +1,566 @@
+[
+  {
+    "education": "Ph.D.",
+    "specialization": "Pharmacy (Pharmaceutical Chemistry)",
+    "address": "Department of Pharmacy University of Agriculture Faisalabad",
+    "phone": "+92419200161 - Ext. 3145",
+    "email": "dr.farooq@uaf.edu.pk",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Farooq Azam",
+    "designation": "Assistant Professor",
+    "links": [
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=wTyGqzMAAAAJ&hl=en"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/328139554_Leishmanicidal_activity_of_aerial_parts_of_ranunculus_muricatus_and_isolation_of_stigmasterol_and_b-sitosterol_as_active_constituents"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/331035789_A_review_on_advancements_in_ethnomedicine_and_phytochemistry_of_Tribulus_terrestris-a_plant_with_multiple_health_benefits"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/332151764_In-vitro_assessment_of_anti-bacterial_anti-fungal_and_anti-_oxidant_potential_of_Ficus_carica_stems_bark"
+      }
+    ],
+    "publications": [
+      {
+        "title": "Functionalized crosslinked interpenetrating polymeric network for pHresponsive colonic drug delivery",
+        "venue": "International Journal of polymeric materials and polymeric biomaterials, 70 (9)",
+        "year": "2020-03-27",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/00914037.2020.1740995"
+      },
+      {
+        "title": "Caffeoyl-β-D-glucopyranoside and 1,3-dihydroxy-2-tetracosanoylamino-4-(E)-nonadecene isolated from Ranunculus muricatus exhibit antioxidant activity",
+        "venue": "Journal of Scientific reports/Nature research, 9 (1)",
+        "year": "2019-10-30",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6821768/"
+      },
+      {
+        "title": "Evaluation of Antibacterial and Antifungal Activity of Ficus carica and Cassia fistula",
+        "venue": "Latin American Journal of Pharmacy, 32 (9)",
+        "year": "2013-09-30",
+        "url": "https://www.academia.edu/6574467/Evaluation_of_Antibacterial_and_Antifungal_Activity_of_Ficus_carica_and_Cassia_fistula"
+      },
+      {
+        "title": "Leishmanicidal activity of Aerial parts of Ranunculus muricatus and isolation of Stigmasterol & β-sitosterol as active constituents",
+        "venue": "Latin American Journal of Pharmacy, ()",
+        "year": "2018-07-30",
+        "url": "https://www.researchgate.net/publication/328139554_Leishmanicidal_activity_of_aerial_parts_of_ranunculus_muricatus_and_isolation_of_stigmasterol_and_b-sitosterol_as_active_constituents"
+      },
+      {
+        "title": "Thiolation of arabinoxylan and its application in the fabrication of PH sensitive thiolated arabinoxylan grafted acrylic acid copolymer",
+        "venue": "Drug Development and Industrial Pharmacy, 45 (5)",
+        "year": "2019-02-11",
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/03639045.2019.1569041"
+      },
+      {
+        "title": "Is cannabidiol, A promising substance for new drug development? A review of its potential therapeutic application",
+        "venue": "Critical review in Eukaryotic Gene Expression, 28 (1)",
+        "year": "2018-02-15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29773016/"
+      },
+      {
+        "title": "Comprehensive analysis of phytochemical constituents, ethno pharmacological investigation of genus Datura",
+        "venue": "Critical Reviews™ in Eukaryotic Gene Expression, 28 (3)",
+        "year": "2018-10-10",
+        "url": "https://www.dl.begellhouse.com/journals/6dbf508d3b17c437,25dd0ac14be836ab,2d7e76922f45ceba.html"
+      },
+      {
+        "title": "Effect of food azo-dye tartrazine on physiological functions of pancreas and glucose homeostasis",
+        "venue": "Turkish Journal of Biochemistry, 44 (2)",
+        "year": "2018-08-08",
+        "url": ""
+      },
+      {
+        "title": "INFLUENCE OF GINKGO BILOBA ON BIRTH WEIGHT AND HISTOMORPHOMETRICCHARACTERISTICS OF NEONATAL KIDNEYS IN ALBINO RATS",
+        "venue": "Veterinarski Arhiv , 90 (2)",
+        "year": "2020-03-11",
+        "url": "https://hrcak.srce.hr/file/346507"
+      },
+      {
+        "title": "A review on botanical, phytochemical and pharmacological reports of conocarpus erectus",
+        "venue": "Pakistan Journal of Agricultural Research, 32 (1)",
+        "year": "2019-02-12",
+        "url": "http://researcherslinks.com/current-issues/A-Review-on-Botanical-Phytochemical-and-Pharmacological-Reports-of-Conocarpus-Erectus/24/8/2031/html"
+      },
+      {
+        "title": "Phytochemical and Biological Reports of Ficus carica L. Stem Bark –A Review",
+        "venue": "Hamdard Medicus, 61 (2)",
+        "year": "2018-02-07",
+        "url": ""
+      },
+      {
+        "title": "A review on advancements in ethnomedicine and phytochemistry of Tribulus terrestris a plant with multiple health benefits. A systemic review",
+        "venue": "International Journal of Biosciences, 14 (1)",
+        "year": "2019-01-11",
+        "url": "https://www.researchgate.net/publication/331035789_A_review_on_advancements_in_ethnomedicine_and_phytochemistry_of_Tribulus_terrestris-a_plant_with_multiple_health_benefits"
+      },
+      {
+        "title": "In-vitro assessment of anti-bacterial, anti-fungal and anti- oxidant potential of Ficus carica stems bark",
+        "venue": "International Journal of Biosciences, 14 ( 1)",
+        "year": "2019-01-31",
+        "url": "https://www.researchgate.net/publication/332151764_In-vitro_assessment_of_anti-bacterial_anti-fungal_and_anti-_oxidant_potential_of_Ficus_carica_stems_bark"
+      },
+      {
+        "title": "Applications of Encapsulation and Controlled Release",
+        "venue": "CRC Press",
+        "year": "2022-08-29",
+        "url": "https://www.routledge.com/Applications-of-Encapsulation-and-Controlled-Release/Mishra/p/book/9781032401171"
+      }
+    ],
+    "id": "96",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/194448e1-0cab-42dc-9047-2013d52df49e.jpg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Pharmacology",
+    "researchAreas": "Cardio Vascular Pharmacology, Endothelial dysfunction, Oxidative Stress, Autoimmune diseases",
+    "address": "Department of Pharmacy University of Agriculture faisalabad",
+    "phone": "+92419200161 - Ext. 3145",
+    "email": "dr.makmal@uaf.edu.pk",
+    "secondaryEmail": "dr.makmal@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Muhammad Akmal Farooq",
+    "designation": "Assistant Professor",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Muhammad-Akmal-Farooq?ev=hdr_xprf"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0009-0008-8238-3282"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?hl=en&user=CSsswMIAAAAJ"
+      }
+    ],
+    "publications": [
+      {
+        "title": "Empagliflozin improved systolic blood pressure, endothelial dysfunction and heart remodeling in the metabolic syndrome ZSF1 rat",
+        "venue": "Cardiovascular diabetology, 19 ()",
+        "year": "2020-02-18",
+        "url": "https://cardiab.biomedcentral.com/articles/10.1186/s12933-020-00997-7"
+      },
+      {
+        "title": "Phytochemical Characterization and Anti-Arthritic potential of Green synthesized CuO Nanoparticles Derived from Bistorta amplexicaulis Root Extract",
+        "venue": "Frontiers in Pharmacology, 15 ()",
+        "year": "2024-12-17",
+        "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1474592/full"
+      },
+      {
+        "title": "Intake of omega-3 formulation EPA:DHA 6:1 by old rats for 2 weeks improved endothelium-dependent relaxations and normalized the expression level of ACE/AT1R/NADPH oxidase and the formation of ROS in the mesenteric artery",
+        "venue": "Biochemical Pharmacology, 173 ()",
+        "year": "2020-03-01",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0006295219304484?via%3Dihub"
+      },
+      {
+        "title": "Ageing enhances the shedding of splenocyte microvesicles with endothelial pro-senescent effect that is prevented by a short-term intake of omega-3 PUFA EPA: DHA 6:1",
+        "venue": "Biochemical pharmacology, 173 ()",
+        "year": "2020-03-01",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0006295219304332"
+      },
+      {
+        "title": "Oral intake of EPA: DHA 6: 1 by middle-aged rats for one week improves age-related endothelial dysfunction in both the femoral artery and vein: role of cyclooxygenases",
+        "venue": "International Journal of Molecular Sciences, 21 (3)",
+        "year": "2020-01-30",
+        "url": "https://www.mdpi.com/1422-0067/21/3/920"
+      },
+      {
+        "title": "Hawthorn berry (crataegus songarica) causes endothelium-dependent relaxation of the porcine coronary artery: Role of Estrogen receptors",
+        "venue": "Journal of Berry Research, 11 (2)",
+        "year": "2021-06-14",
+        "url": "https://journals.sagepub.com/doi/abs/10.3233/JBR-200662"
+      },
+      {
+        "title": "Fumaria indica (Hausskn.) Pugsley Hydromethanolic Extract: Bioactive Compounds Identification, Hypotensive Mechanism, and Cardioprotective Potential Exploration",
+        "venue": "ACS omega, 9 (3)",
+        "year": "2024-01-06",
+        "url": "https://pubs.acs.org/doi/10.1021/acsomega.3c07655"
+      },
+      {
+        "title": "229 - Chronic oral intake of EPA:DHA 6:1 improves both the NO and EDH components of ageing-related endothelial dysfunction and vascular oxidative stress in rats",
+        "venue": "Printemps de la Cardiologie : Recherche Fondamentale et Clinique - Elsevier Masson - Nantes, France",
+        "year": "2017-04-06",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1878648017304779?via%3Dihub"
+      },
+      {
+        "title": "P2253 Intake of the omega 3 PUFAs formulation EPA:DHA 6:1 by aged rats reduced shedding of microvesicles from spleen-derived cultured leukocytes and their ability to promote senescence in endothelial cells",
+        "venue": "ESC Congress 2019 together with World Congress of Cardiology 31 August – 4 September 2019, Paris - France - Oxford University Press - Paris, France",
+        "year": "2019-08-31",
+        "url": "https://academic.oup.com/eurheartj/article-abstract/40/Supplement_1/ehz748.0731/5595529"
+      },
+      {
+        "title": "P3472 Oral intake of EPA:DHA 6:1 improves ageing-related blunted endothelium-dependent relaxations and increased contractile responses in the mesenteric artery: role of oxidative stress and cyclooxygenases",
+        "venue": "ESC Congress 2017, 26-30 August, Barcelona, Spain - Oxford University Press - Barcelona, Spain",
+        "year": "2017-08-26",
+        "url": "https://academic.oup.com/eurheartj/article-abstract/38/suppl_1/ehx504.P3472/4089976?redirectedFrom=fulltext"
+      },
+      {
+        "title": "O38 The omega-3 EPA:DHA 6:1 formulation improves ageing-related blunted endothelium-dependent relaxations and increased contractile responses in the mesenteric artery: Role of oxidative stress and cyclooxygenases",
+        "venue": "Joint ICMAN and IUPHAR natural products section meeting. Aberdeen UK 27-29th September 2017 - Elsevier - Aberdeen, United Kingdom",
+        "year": "2017-09-27",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0006295217304264"
+      },
+      {
+        "title": "Atrial endothelial cells senescence promotes thrombogenicity, inflammation and extracellular matrix remodeling: Role of the local Ang II/AT1 receptor pathway",
+        "venue": "Printemps de la Cardiologie 2018, Montpellier France - Elsevier - Montpellier, France",
+        "year": "2018-04-04",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1878648018301022"
+      },
+      {
+        "title": "Empagliflozin, a sodium-glucose cotransporter inhibitor, improved heart remodeling and mesenteric artery endothelial function in the metabolic syndrome with HFpEF ZSF1 rat: Role of cyclooxygenases",
+        "venue": "Printemps de la Cardiologie 2019, 1-3 April, Lille, France - Elsevier - Lille, France",
+        "year": "2019-04-01",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1878648019301533"
+      },
+      {
+        "title": "P2622 Ageing-related endothelial dysfunction in the femoral vein is mediated by cyclooxygenases: Role of thromboxane prostanoid receptors",
+        "venue": "ESC Congress 2018 25 - 29 August Munich, Germany - Oxford University Press - Munich, Germany",
+        "year": "2018-08-25",
+        "url": "https://academic.oup.com/eurheartj/article-abstract/39/suppl_1/ehy565.P2622/5082107?redirectedFrom=fulltext"
+      }
+    ],
+    "id": "651",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/d7d3789e-9a5c-4ffc-a8ec-4078d9083325.jpg"
+  },
+  {
+    "education": "M. Phil.",
+    "specialization": "Pharmacology",
+    "address": "Department of Pharmacy University of Agriculture faisalabad",
+    "phone": "+92419200161 - Ext. 3145",
+    "email": "mzkhan@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Mr. Muzammil Zaman Khan",
+    "designation": "Lecturer",
+    "id": "406",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/3bb7e792-a2f0-465b-974f-8a78a676aa3f.jpg"
+  },
+  {
+    "education": "Ph.D.",
+    "address": "Department of Pharmacy University of Agriculture Faisalabad",
+    "phone": "+92419200161 - Ext. 3145",
+    "email": "drdawood.naseer@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Dawood Naseer",
+    "designation": "Lecturer",
+    "id": "403",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/32627405-a287-456a-9ed2-e88dd9708550.jpg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Pharmacology, Pharmaceutical Sciences",
+    "researchAreas": "Ethnopharmacology, Toxicology, Inflammatory diseases, Nanomedicine, Transdermal drug delivery",
+    "address": "Department of Pharmacy University of Agriculture Faisalabad",
+    "phone": "+92419200161 - Ext. 3145",
+    "email": "bushra.akhtar@uaf.edu.pk",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Bushra Akhtar",
+    "designation": "Lecturer",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Bushra-Akhtar"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0000-0001-8380-7827"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/bushra-akhtar-760054101/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?hl=en&user=td4AaWIAAAAJ&view_op=list_works&authuser=1&sortby=pubdate"
+      }
+    ],
+    "id": "400",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/e4ac79cc-25bc-403f-9fb7-dfdbe6957349.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "address": "Department of Pharmacy University of Agriculture Faisalabad",
+    "phone": "+92419200161 - Ext. 3145",
+    "email": "sidra.altaf@uaf.edu.pk",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Sidra Altaf",
+    "designation": "Lecturer",
+    "id": "401",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/08c28aaa-203b-429d-9d6a-3e81b5a21497.jpg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Pharmacology",
+    "researchAreas": "Identification/screening of natural source based therapeutic entities for their possible regulatory roles in different diseases. Evaluation of various bioactive compounds for the management of metabolic and cardiovascular disorders, identifying new targets for drug action. Drug development for metabolic disorders.",
+    "address": "Department of Pharmacy, Faculty of Health and Pharmaceutical Sciences, University of Agriculture Faisalabad",
+    "phone": "+92419200161 - Ext. 3145",
+    "email": "wafa.majeed@uaf.edu.pk",
+    "secondaryEmail": "wafamajeed@hotmail.com",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Wafa Majeed",
+    "designation": "Lecturer",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Wafa-Majeed?ev=prf_overview"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/317324156_Pharmacological_evaluation_of_Vernonia_elaeagnifolia_Asteraceae_leaves_in_hyperlipidemic_albino_rabbits"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/359578886_Antitumor_activity_of_berberine_against_breast_cancer_A_REVIEW"
+      }
+    ],
+    "publications": [
+      {
+        "title": "Rhoifolin Improves Glycometabolic Control in Streptozotocin Induced Diabetic Rats by Up-Regulating the Expression of Insulin Signaling Proteins and Down-Regulating the MAPK/JNKPathway",
+        "venue": "Pharmaceuticals, 18 (3)",
+        "year": "2025-03-02",
+        "url": "https://www.mdpi.com/1424-8247/18/3/361"
+      },
+      {
+        "title": "Phytochemical characterization and anti-arthritic potential of green-synthesized CuO nanoparticles derived from the Bistorta amplexicaulis root extract",
+        "venue": "Frontiers in Pharmacology, 15 (2024)",
+        "year": "2024-12-17",
+        "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1474592/full"
+      },
+      {
+        "title": "The protective effects of Acorus calamus L. rhizome extracts against rheumatoid arthritis-associated dyslipidemia, oxidative stress, and liver injury in rats",
+        "venue": "Journal of Applied Animal Research , 52 (1)",
+        "year": "2024-09-10",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/09712119.2024.2402045?scroll=top&needAccess=true#abstract"
+      },
+      {
+        "title": "Chenopodium quinoa seeds extract as cell growth regulator against induced lung injury in Wistar rat",
+        "venue": "Pakistan Journal of Agricultural Sciences, 61 (1)",
+        "year": "2024-03-21",
+        "url": "https://scholar.google.com.pk/scholar?q=Chenopodium+quinoa+seeds+extract+as+cell+growth+regulator+against+induced+lung+injury+in+Wistar+rat&hl=en&as_sdt=0&as_vis=1&oi=scholart"
+      },
+      {
+        "title": "Phytochemical Analysis and Investigation of Anti-Inflammatory, Anti-Nociceptive, and Anti-Pyretic Activities of Acorus calamus Linn. Rhizome Extracts in Animal Models",
+        "venue": "Pakistan Journal of Zoology, 2024 ()",
+        "year": "2024-09-26",
+        "url": "https://researcherslinks.com/uploads/articles/1727693906_PJZ_MH20240506024014-R1_Bari%20et%20al.pdf"
+      },
+      {
+        "title": "Phenolics Extracted from Jasminum sambac Mitigates Diabetic Cardiomyopathy by Modulating Oxidative Stress, Apoptotic Mediators and the Nfr-2/HO-1 Pathway in Alloxan-Induced Diabetic Rats",
+        "venue": "Molecules, 28 (14)",
+        "year": "2023-07-17",
+        "url": "https://www.mdpi.com/1420-3049/28/14/5453"
+      },
+      {
+        "title": "Antioxidant and hepatoprotective activities of Acacia jacquemontii stem extract against high-fat and CCl4 induced liver injury in rat’s model.",
+        "venue": "Endocrine, Metabolic & Immune Disorders - Drug Targets, 23 (1)",
+        "year": "2022-10-03",
+        "url": "https://www.eurekaselect.com/article/124742"
+      },
+      {
+        "title": "Acacia jacquemontii ethyl acetate extract reduces hyperglycemia and pro‑infammatory markers while increasing endogenous antioxidant potential in alloxan‑induced diabetic rats",
+        "venue": "Environmental Science and Pollution Research, 29 ()",
+        "year": "2022-03-09",
+        "url": "https://link.springer.com/article/10.1007/s11356-022-19493-4"
+      },
+      {
+        "title": "Gisekia pharnaceoides Restores Colonic Mucosal Homeostasis by Regulating Antioxidant Enzyme System and Cytokines Signaling in Ulcerative Colitis Mice Model",
+        "venue": "Endocrine, Metabolic & Immune Disorders - Drug Targets, 22 (1 (2022))",
+        "year": "2021-12-31",
+        "url": "https://www.eurekaselect.com/article/118780"
+      },
+      {
+        "title": "Opuntia ficus indica (L.) fruit extract alleviates oxidative stress through activation of dual oxidases and Keap1/Nrf2 signaling cascades in high-fat-diet associated atherosclerosis rats",
+        "venue": "Toxicology Research, 11 (6)",
+        "year": "2022-10-15",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9773065/"
+      },
+      {
+        "title": "Antioxidative efficacy of Opuntia ficus-indica (L.) fruit extract against Carbon tetrachloride induced acute liver injury in rats",
+        "venue": "Pakistan Journal of Agricultural Sciences, 59 (4)",
+        "year": "2022-08-28",
+        "url": "https://www.cabidigitallibrary.org/doi/pdf/10.5555/20230396129"
+      },
+      {
+        "title": "Glinus lotoides ethanolic extract alleviates LPS-induced anxiety and depression-like behavior by modulating antioxidant and inflammatory biomarkers in rats",
+        "venue": "Asian Pacific Journal of Tropical Biomedicine, 12 (2)",
+        "year": "2022-01-21",
+        "url": "https://journals.lww.com/aptb/fulltext/2022/12020/glinus_lotoides_ethanolic_extract_alleviates.4.aspx"
+      },
+      {
+        "title": "Acacia nilotica polyphenol extract restores glucose homeostasis by upregulating the insulin secretion and lowering the oxidative stress through down regulation of c-Jun N-terminal kinase (JNK) signaling cascade",
+        "venue": "Journal of King Saud University – Science, 33 (5)",
+        "year": "2021-07-01",
+        "url": "https://www.sciencedirect.com/science/article/pii/S101836472100135X"
+      },
+      {
+        "title": "Effect of Caesalpinia bonduc Polyphenol Extract on Alloxan-Induced Diabetic Rats in Attenuating Hyperglycemia by Upregulating Insulin Secretion and Inhibiting JNK Signaling Pathway",
+        "venue": "Oxidative Medicine and Cellular Longevity, 2020 ()",
+        "year": "2020-03-17",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2020/9020219"
+      },
+      {
+        "title": "Polyherbal Formulation Prevents Hyperglycemia by Modulating the Biochemical Parameters and Upregulating the Insulin Signaling Cascade in Alloxan Induced Hyperglycemic Rats",
+        "venue": "Pakistan Veterinary Journal, 38 (2)",
+        "year": "2018-03-28",
+        "url": "https://www.pvj.com.pk/pdf-files/38_2/121-126.pdf"
+      },
+      {
+        "title": "Anti-Hyperglycemic Efficacy of Derris ovalifolia in Alloxan-Induced Diabetic Wister Rats",
+        "venue": "Pakistan Veterinary Journal, 40 (1)",
+        "year": "2019-05-21",
+        "url": "https://www.pvj.com.pk/pdf-files/40_1/108-112.pdf"
+      },
+      {
+        "title": "Computer Simulation Modeling for Analyzing Mammary Gland Tumor Cells Aggression Level Restricted by Comparative Chemotherapy using Docetaxel and Doxorubicin Both with Cyclophosphamide",
+        "venue": "Pakistan Veterinary Journal, 39 (3)",
+        "year": "2019-07-06",
+        "url": "https://pvj.com.pk/pdf-files/39_3/416-422.pdf"
+      },
+      {
+        "title": "Biochemical and histopathological investigations of antidiabetic potential of polyherbal formulation in alloxan induced diabetic rats",
+        "venue": "Pakistan Journal of Agricultural Sciences, 55 (3)",
+        "year": "2019-06-03",
+        "url": ""
+      },
+      {
+        "title": "Haematopoietic effects of Angelica sinensis root cap polysaccharides against lisinopril-induced anaemia in albino rats",
+        "venue": "PHARMACEUTICAL BIOLOGY, 55 (1)",
+        "year": "2017-01-22",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/13880209.2016.1230635#abstract"
+      },
+      {
+        "title": "Histopathological evaluation of gastroprotective effect of Berberis vulgaris (Zereshk) seeds against aspirin induced ulcer in albino mice",
+        "venue": "Pakistan Journal of Pharmaceutical Sciences, 28 (6)",
+        "year": "2015-11-03",
+        "url": "https://www.pjps.pk/uploads/pdfs/28/6/Paper-6.pdf"
+      },
+      {
+        "title": "AMELIORATIVE EFFECTS OF QURS-E-AFSANTEEN ON GENTAMICIN INDUCED HEPATOTOXICITY AND OXIDATIVE STRESS IN RABBITS",
+        "venue": "Pakistan Journal of Agricultural Sciences, 54 (1)",
+        "year": "2017-03-03",
+        "url": "https://www.cabidigitallibrary.org/doi/pdf/10.5555/20173108150"
+      },
+      {
+        "title": "Pharmacological evaluation of Vernonia elaeagnifolia (Asteraceae) leaves in hyperlipidemic albino rabbits",
+        "venue": "Tropical Journal of Pharmaceutical Research , 16 (5)",
+        "year": "2017-05-14",
+        "url": "https://www.researchgate.net/publication/317324156_Pharmacological_evaluation_of_Vernonia_elaeagnifolia_Asteraceae_leaves_in_hyperlipidemic_albino_rabbits"
+      },
+      {
+        "title": "Diverse Signaling Pathways and Current Status of Molecular Targeted Treatments for Hepatocellular Carcinoma",
+        "venue": "Critical Reviews™ in Eukaryotic Gene Expression, 27 (4)",
+        "year": "2017-12-18",
+        "url": "https://www.dl.begellhouse.com/journals/6dbf508d3b17c437,472346f663f7f2e2,79c29a2d735bd938.html"
+      },
+      {
+        "title": "Medicinal plants with gastroprotective potential",
+        "venue": "Bangladesh Journal of Pharmacology, 10 (3)",
+        "year": "2015-07-09",
+        "url": "https://www.bdpsjournal.org/index.php/bjp/article/view/408"
+      },
+      {
+        "title": "Breast Cancer: Major Risk Factors and Recent Developments in Treatment",
+        "venue": "Asian Pacific Journal of Cancer Prevention, 15 (8)",
+        "year": "2014-08-08",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24870721/"
+      },
+      {
+        "title": "Gastric Carcinoma: Recent Trends in Diagnostic Biomarkers and Molecular Targeted Therapies",
+        "venue": "Asian Pacific Journal of Cancer Prevention, 17 (7)",
+        "year": "2016-07-07",
+        "url": "https://journal.waocp.org/?sid=Entrez:PubMed&id=pmid:27509928&key=2016.17.7.3053"
+      },
+      {
+        "title": "ANTITUMOR ACTIVITY OF BERBERINE AGAINST BREAST CANCER: A REVIEW",
+        "venue": "INTERNATIONAL RESEARCH JOURNAL OF PHARMACY, 6 (2)",
+        "year": "2015-02-23",
+        "url": "https://www.researchgate.net/publication/359578886_Antitumor_activity_of_berberine_against_breast_cancer_A_REVIEW"
+      },
+      {
+        "title": "EVALUATION OF BIOMEDICAL IMPORTANCE OF CHLOROGENIC ACID IN THE TREATMENT OF DIABETES MELLITUS IN IN-VIVO ALLOXAN INDUCED DIABETIC RAT MODELS",
+        "venue": "International Journal of Advanced Research, 5 (4)",
+        "year": "2017-04-13",
+        "url": "https://www.journalijar.com/uploads/129_IJAR-16713.pdf"
+      },
+      {
+        "title": "Mosquito-Borne dengue fever-an update. In: One Health Triad",
+        "venue": "Unique Scientific Publishers",
+        "year": "2023-03-25",
+        "url": "https://uniquescientificpublishers.com/wp-content/uploads/2023/oht-v3/Volume-3.pdf"
+      }
+    ],
+    "id": "402",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/8ff782f4-cdd8-4fe6-8fd6-a8d68371b5ba.jpg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Pharmaceutics",
+    "researchAreas": "Lipid and Polymer based Microparticle and Nanoparticle drug delivery systems and Hydrogels based drug delivery systems",
+    "address": "Department of Pharmacy University of Agriculture faisalabad",
+    "phone": "+92419200161 - Ext. 3145",
+    "email": "zunaira.afzal@uaf.edu.pk",
+    "secondaryEmail": "zunairanauman281@gmail.com",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Zunaira Afzal",
+    "designation": "Lecturer",
+    "publications": [
+      {
+        "title": "Trends in the Use of Prescription Antibiotics and Other Medications in Gastroenteritis Pediatric Patients in Punjab, Pakistan",
+        "venue": "Latin American Journal of Pharmacy, 11 (38)",
+        "year": "2025-04-29",
+        "url": ""
+      },
+      {
+        "title": "Sensitive and Inexpensive HPLC Method for Combined Monitoring of Metformin and Sitagliptin in Plasma",
+        "venue": "Latin American Journal of Pharmacy, 9 (38)",
+        "year": "2025-04-29",
+        "url": ""
+      },
+      {
+        "title": "Moxifloxacin loaded nanoparticles of disulfide bridged thiolated chitosan-eudragit RS100 for controlled drug delivery",
+        "venue": "International Journal of Biological Macromolecules, (182)",
+        "year": "2025-04-29",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34087298/"
+      },
+      {
+        "title": "Synthesis and characterization of cetirizine-containing, pH-sensitive acrylic acid/poly(vinyl alcohol) hydrogels",
+        "venue": "journal of Applied Polymer Science, 9 (43407)",
+        "year": "2025-04-29",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/app.43407"
+      },
+      {
+        "title": "Fabrication and characterization of itraconazole loaded anisotropic solid lipid-mannitol microstructures for enhanced antifungal activity",
+        "venue": "Pakistan Journal of Pharmaceutical Sciences , NO.4 (suppl) (34)",
+        "year": "2025-04-29",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34799338/"
+      },
+      {
+        "title": "Diffusion coefficient, porosity measurement, dynamic and equilibrium swelling studies of Acrylic acid/Polyvinyl alcohol (AA/PVA) hydrogels",
+        "venue": "Pakistan Journal of Pharmaceutical Research , 1 (2)",
+        "year": "2025-04-29",
+        "url": "https://journals.indexcopernicus.com/search/article?articleId=1486416"
+      }
+    ],
+    "id": "423",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/2ec504c3-061d-487f-b570-43579b14df26.jpeg"
+  },
+  {
+    "education": "M. Phil.",
+    "specialization": "Pharmacognosy",
+    "researchAreas": "Pharmacognosy",
+    "address": "Department of Pharmacy University of Agriculture Faisalabad",
+    "phone": "+92419200161 - Ext. 3145",
+    "email": "anam.hanif@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Ms. Anam Hanif",
+    "designation": "Lecturer",
+    "id": "778",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/8128a534-db1d-438d-808e-8cc663129147.jpg"
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "leader": {
+    "education": "MS",
+    "address": "Treasurer's Office, University of Agriculture, Faisalabad – 38040",
+    "phone": "+92419200161 - Ext. 2203",
+    "email": "treasurer@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "id": "828",
+    "name": "Mr. Syed Zeeshan Ishfaq Bukhary",
+    "designation": "Director",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/cb8ceeda-9d76-421d-b7d1-74bbf1c02356.jfif"
+  },
+  "staff": [
+    {
+      "education": "M. Sc.",
+      "specialization": "Economics",
+      "address": "Office of the Treasurer",
+      "phone": "+92419200376 - Ext. 2201",
+      "email": "faisal.sial@uaf.edu.pk",
+      "hecApprovedSupervisor": "No",
+      "id": "775",
+      "name": "Mr. Faisal Shahzad",
+      "designation": "Deputy Treasurer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/5de8195f-4b12-4c93-ac38-ea729b8dfecb.png"
+    },
+    {
+      "education": "MBA",
+      "specialization": "Finance, UAF",
+      "address": "Treasurer's Office, University of Agriculture, Faisalabad – 38040",
+      "phone": "+92419200161 - Ext. 2212",
+      "email": "shamim.akhtar@uaf.edu.pk",
+      "hecApprovedSupervisor": "No",
+      "id": "829",
+      "name": "Ms. SHAMIM AKHTAR",
+      "designation": "Deputy Treasurer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/0f573886-c4af-4e4b-bb05-c7b6ec0d9922.jpg"
+    },
+    {
+      "education": "M. Sc.",
+      "address": "Treasurer's Office, University of Agriculture, Faisalabad – 38040",
+      "phone": "+92419200161 - Ext. 2232",
+      "email": "accounts.coord@uaf.edu.pk",
+      "hecApprovedSupervisor": "No",
+      "id": "830",
+      "name": "Mr. Ghulam Shabbir",
+      "designation": "Account Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/dd90936d-8d6a-4e9e-93a6-807b235df6af.jpg"
+    },
+    {
+      "education": "MS",
+      "specialization": "Business Administration",
+      "address": "Treasurer's Office, University of Agriculture, Faisalabad – 38040",
+      "phone": "+92419200161 - Ext. 2213",
+      "email": "",
+      "hecApprovedSupervisor": "No",
+      "id": "831",
+      "name": "Mr. Zaheer Ali",
+      "designation": "Account Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/ffe05d7d-cae0-4594-98bc-d91db0c45e6b.jpg"
+    },
+    {
+      "education": "M. Phil.",
+      "specialization": "Education, MCom (Finance)",
+      "researchAreas": "Pension",
+      "address": "Treasurer's Office, University of Agriculture, Faisalabad – 38040",
+      "phone": "+92419200161 - Ext. 2205",
+      "email": "",
+      "hecApprovedSupervisor": "No",
+      "id": "832",
+      "name": "Mr. MUHAMMAD BILAL FAROOQE",
+      "designation": "Account Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/c4ecaf83-a4b7-40c3-8122-68f3f737f91e.jpg"
+    },
+    {
+      "education": "M. Phil.",
+      "specialization": "Education",
+      "address": "Treasurer's Office, University of Agriculture, Faisalabad – 38040",
+      "phone": "+92419200161 - Ext. 2211",
+      "email": "saneela.safdar@uaf.edu.pk",
+      "hecApprovedSupervisor": "No",
+      "id": "835",
+      "name": "Ms. Saneela Safdar",
+      "designation": "Account Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/9d5098fe-d4ef-414c-82aa-b9a5697f9927.jpeg"
+    },
+    {
+      "education": "M. A.",
+      "address": "Treasurer's Office, University of Agriculture, Faisalabad – 38040",
+      "phone": "+92419200161 - Ext. 2206",
+      "email": "",
+      "hecApprovedSupervisor": "No",
+      "id": "833",
+      "name": "Mr. Javed Iqbal",
+      "designation": "Admin Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/c070459c-edaa-4eca-98e0-2aef93132fc8.jfif"
+    },
+    {
+      "education": "MS",
+      "address": "Treasurer's Office, University of Agriculture, Faisalabad – 38040",
+      "phone": "+92419200161 - Ext. 2406",
+      "email": "",
+      "secondaryEmail": "israrhussain11@gmail.com",
+      "hecApprovedSupervisor": "No",
+      "id": "834",
+      "name": "Mr. Muhammad Israr Hussain Bajwa",
+      "designation": "Admin Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/92c86972-b800-4f85-8c0f-569c685deeaa.jpeg"
+    },
+    {
+      "education": "M. Phil.",
+      "specialization": "Financial Assistance, Accounts and University Advancement",
+      "researchAreas": "Economics & HRM",
+      "address": "Directorate of Financial Assistance and University Advancement, University of Agriculture, Faisalabad",
+      "phone": "+92419200351 - Ext. 3609",
+      "email": "shahroz.riasat@uaf.edu.pk",
+      "secondaryEmail": "ranashahroz10@gmail.com",
+      "hecApprovedSupervisor": "No",
+      "id": "607",
+      "name": "Mr. Shahroz Riasat",
+      "designation": "Assistant Accounts Officer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/ec998c45-c74b-4440-b292-e3dc68eb6974.jfif"
+    },
+    {
+      "education": "M. A.",
+      "specialization": "Economics",
+      "researchAreas": "Finance, Procurement, Audit and Accounts",
+      "address": "Office of Research, Innovation Commercialization , UAF",
+      "phone": "+92419200161 - Ext. 2406",
+      "email": "asimraheel@uaf.edu.pk",
+      "secondaryEmail": "asimeastxs@gmail.com",
+      "hecApprovedSupervisor": "No",
+      "id": "644",
+      "name": "Mr. Asim Raheel",
+      "designation": "Deputy Treasurer",
+      "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/5bde2a41-a207-49c2-9dd7-07240ead63c5.jpg"
+    }
+  ],
+  "phone": "+92 41 9200161-70",
+  "address": "University of Agriculture, Agriculture University Road, Faisalabad, Pakistan 38000",
+  "hours": "Monday to Friday, 8:00 AM to 4:00 PM"
+}

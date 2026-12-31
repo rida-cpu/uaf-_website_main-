@@ -1,0 +1,85 @@
+[
+  {
+    "education": "Ph.D.",
+    "specialization": "Pharmacology",
+    "researchAreas": "Current research is focused on preparation and evaluation of nanoparticles loaded with synthetic and herbal compounds for anti-diabetic and anti-arthritic potential",
+    "address": "Institute of Physiology and Pharmacology Faculty of Veterinary Science -UAF",
+    "phone": "+92419200161 - Ext. 3150",
+    "email": "bilal.aslam@uaf.edu.pk",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Bilal Aslam",
+    "designation": "Professor",
+    "publications": [
+      {
+        "title": "Anti-Pyretic, Analgesic, and Anti-Inflammatory Activities of Meloxicam and Curcumin Co-Encapsulated PLGA Nanoparticles in Acute Experimental Models",
+        "venue": "Metabolites, 13 (8)",
+        "year": "2024-04-16",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10456287/"
+      },
+      {
+        "title": "Physicochemical characterization and preliminary in vitro antioxidant activities of curcumin and meloxicam co-encapsulated PLGA nanoparticles",
+        "venue": "Pak. Journal of Pharmaceutical Science, 36 (1)",
+        "year": "2023-11-15",
+        "url": "https://www.pjps.pk/special-issue"
+      }
+    ],
+    "id": "419",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/30d13261-356d-40ac-8f96-73d6744c6f7d.jpeg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Pharmacology",
+    "researchAreas": "Pharmacology of medicinal plants",
+    "address": "Institute of Physiology and Pharmacology Faculty of Veterinary Science -UAF",
+    "phone": "+92419200161 - Ext. 3119",
+    "email": "faiza.hassan@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "name": "Dr. Faiza Hassan",
+    "designation": "Lecturer",
+    "links": [
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0000-0002-6831-5741"
+      }
+    ],
+    "id": "422",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/e44e0e21-cb4a-49db-b6b9-0917c6929c80.jpg"
+  },
+  {
+    "education": "Ph.D.",
+    "specialization": "Pharmacology",
+    "researchAreas": "Phytotherapy-Based solutions for Human and Veterinary Diseases” (Focused on natural products, ethnomedicine, functional foods, and One Health applications) \"Bridging traditional medicine and modern pharmacology to develop safe, effective, and affordable herbal products for One Health applications.\" Research Focus Phytotherapy-Based Product Development for Human and Veterinary Diseases (Emphasizing natural products, ethnomedicine, functional foods, and One Health applications) Overview My research explores the interface between traditional medicinal knowledge and modern pharmacological science, aiming to develop evidence-based, safe, and affordable herbal formulations for both human and veterinary use. This work contributes to the global One Health framework by addressing interconnected health challenges across people, animals, and the environment. Key Research Areas • Phytotherapy & Ethnomedicine: Documentation and validation of traditional plant-based remedies for therapeutic applications. • Natural Product Discovery: Isolation, characterization, and bioactivity screening of phytochemicals with pharmacological potential. • Functional Foods & Nutraceuticals: Development of plant-derived formulations to promote wellness and disease prevention. • One Health Integration: Applying phytotherapeutic principles to improve both human and animal health through sustainable, eco-friendly approaches. • Product Development & Quality Assurance: Translating traditional knowledge into standardized, scientifically validated herbal products. Tagline Bridging traditional medicine and modern pharmacology to develop safe, effective, and affordable herbal products for One Health applications.",
+    "address": "Institute of Physiology and Pharmacology",
+    "phone": "+92419200161 - Ext. 3125",
+    "email": "kashif.iqbal@uaf.edu.pk",
+    "hecApprovedSupervisor": "Yes",
+    "name": "Dr. Kashif Iqbal",
+    "designation": "Lecturer",
+    "id": "390",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/9f5e96b9-9f1f-4197-88ba-afe7de918a32.png"
+  },
+  {
+    "id": "421",
+    "name": "Dr. Muhammad Naeem Faisal",
+    "designation": "Associate Professor",
+    "education": "Post-Doc",
+    "address": "Institute of Physiology and Pharmacology, Faculty of Veterinary Science, UAF",
+    "phone": "+92419200161 - Ext. 3153",
+    "email": "m.naeem.faisal@uaf.edu.pk",
+    "hecApprovedSupervisor": "Yes",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/ad937472-078e-494f-ab57-50cb33a23785.JPG"
+  },
+  {
+    "id": "420",
+    "name": "Dr. Shamshad Ul Hassan",
+    "designation": "Assistant Professor",
+    "education": "Ph.D.",
+    "specialization": "Immunology, Parasitology, Bioinformatics, Endocrinology, Next-Generation Sequencing",
+    "researchAreas": "Sustainable solutions in Animal Health and Production",
+    "address": "Institute of Physiology and Pharmacology, Faculty of Veterinary Science, UAF",
+    "phone": "+92419200161 - Ext. 3119",
+    "email": "drshamshad.kalyar@uaf.edu.pk",
+    "hecApprovedSupervisor": "No",
+    "image": "https://web.uaf.edu.pk/UploadFiles/StaffPic/a3c9c793-8b29-4454-ac38-a49d64586140.JPG"
+  }
+]

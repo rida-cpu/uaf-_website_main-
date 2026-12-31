@@ -1,0 +1,97 @@
+{
+  "registrar": {
+    "education": "Post-Doc",
+    "specialization": "Arthropods and Arthropod-borne diseases of one health significance in the scenario of changing climate",
+    "researchAreas": "One Health epidemiology, arthropods and vector-borne disease, climate effects on disease ecology, surveillance and modeling of disease vectors, and molecular studies of associated pathogens.",
+    "address": "Molecular Parasitology and One Health Lab., Department of Parasitology, University of Agriculture, Faisalabad",
+    "phone": "+92419200161 - Ext.",
+    "email": "drsohailuaf@uaf.edu.pk",
+    "secondaryEmail": "drsohailuaf@hotmail.com",
+    "hecApprovedSupervisor": "Yes",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/muhammad-sajid-49901321/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?hl=en&user=1hlED4AAAAAJ"
+      }
+    ],
+    "biography": "Prof. Dr. Muhammad Sohail Sajid is a professor of parasitology. His UAF profile describes leadership of the Department of Parasitology and the Molecular Parasitology and One Health Lab. It also records research grants, postgraduate supervision, research publications and editorial work.",
+    "academicExperience": "The UAF profile records graduate teaching across parasitology, climate change, microbiology, zoology, epidemiology and public health. It also describes previous leadership of the One Health lab at USPCAS-AFS.",
+    "achievements": "The published profile reports 10 research grants as principal or co-principal investigator, mentorship of more than 50 MPhil and 12 PhD scholars in supervisory or committee roles, and research productivity awards from 2010 to 2015. It lists research papers, a textbook, an edited book and editorial work with PJAS."
+  },
+  "feeza-saddique": {
+    "education": "M. Sc. (Hons)",
+    "specialization": "Socil Science",
+    "address": "Office of the Registrar",
+    "phone": "+92419200161 - Ext. 2101",
+    "email": "feeza.siddique@uaf.edu.pk",
+    "secondaryEmail": "fizarana108@gmail.com",
+    "hecApprovedSupervisor": "No"
+  },
+  "muhammad-sarfraz-hussain": {
+    "education": "M. A.",
+    "specialization": "English",
+    "address": "Office of the Registrar, Academic Section, University of Agriculture, Faisalabad.",
+    "phone": "+92419200161 - Ext. 2107",
+    "email": "drg@uaf.edu.pk",
+    "hecApprovedSupervisor": "No"
+  },
+  "asma-hameed": {
+    "education": "M. A.",
+    "address": "Directorate of Graduate Studies, University of Agriculture, Faisalabad, Pakistan.",
+    "phone": "+92419200161 - Ext. 3703",
+    "email": "asmahameeduaf@uaf.edu.pk",
+    "secondaryEmail": "asmahameeduaf@gmail.com",
+    "hecApprovedSupervisor": "No"
+  },
+  "muhammad-usman-ali": {
+    "education": "MS",
+    "specialization": "Management Sciences",
+    "address": "Students' Record Branch, Office of the Registrar, University of Agriculture, Faisalabad.",
+    "phone": "+92419200161 - Ext. 2110",
+    "email": "drsrb@uaf.edu.pk",
+    "hecApprovedSupervisor": "No"
+  },
+  "muhammad-hassan": {
+    "education": "MS",
+    "address": "Office of the Registrar, University of Agriculture, Faisalabad.",
+    "phone": "+92419200161 - Ext. 2101",
+    "email": "hassanro@uaf.edu.pk",
+    "hecApprovedSupervisor": "No"
+  },
+  "sarfraz-rizwan": {
+    "education": "MS",
+    "specialization": "Management Sciences",
+    "address": "Coordination Section, Office of the Registrar, University of Agriculture, Faisalabad.",
+    "phone": "+92419200161 - Ext. 2110",
+    "email": "drc@uaf.edu.pk",
+    "secondaryEmail": "drsrb@uaf.edu.pk",
+    "hecApprovedSupervisor": "No"
+  },
+  "shafqat-nadeem": {
+    "education": "MS",
+    "specialization": "Financial Management",
+    "address": "Litigation Cell, Office of the Registrar, University of Agriculture, Faisalabad.",
+    "phone": "+92419200161 - Ext. 2122",
+    "email": "shafqatnadeem@uaf.edu.pk",
+    "hecApprovedSupervisor": "No"
+  },
+  "ijaz-talib": {
+    "education": "BA",
+    "address": "Office of the Registrar, Students' Record Branch",
+    "phone": "+92419200161 - Ext. 2113",
+    "email": "ijaz.talib@uaf.edu.pk",
+    "hecApprovedSupervisor": "No"
+  },
+  "abdul-shakoor": {
+    "education": "M. Sc. (Hons)",
+    "specialization": "Agronomy",
+    "address": "Coordination Section, Office of the Registrar, University of Agriculture, Faisalabad.",
+    "phone": "+92419200161 - Ext. 2126",
+    "email": "abdul.shakoor@uaf.edu.pk",
+    "hecApprovedSupervisor": "No"
+  }
+}
