@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { LATEST_NEWS } from './CampusEventsSection';
 
@@ -11,7 +11,6 @@ const HERO_BG_SLIDES = LATEST_NEWS.filter((story) => story.image.startsWith('/ba
 });
 
 const SLIDE_INTERVAL_MS = 9000;
-const SLIDE_TRANSITION_MS = 1100;
 const TRACK_SLIDES = [
   HERO_BG_SLIDES[HERO_BG_SLIDES.length - 1],
   ...HERO_BG_SLIDES,
@@ -21,24 +20,22 @@ const TRACK_SLIDES = [
 export function HeroSection() {
   const [activeBgSlide, setActiveBgSlide] = useState(0);
   const [trackPosition, setTrackPosition] = useState(1);
-  const [transitionEnabled, setTransitionEnabled] = useState(true);
   const [paused, setPaused] = useState(false);
-  const animating = useRef(false);
   const isArtworkBanner = HERO_BG_SLIDES[activeBgSlide]?.image.startsWith('/banners/');
 
   const moveSlide = useCallback((direction: -1 | 1) => {
-    if (animating.current || HERO_BG_SLIDES.length < 2) return;
-    animating.current = true;
-    setActiveBgSlide((current) => (current + direction + HERO_BG_SLIDES.length) % HERO_BG_SLIDES.length);
-    setTrackPosition((position) => position + direction);
+    if (HERO_BG_SLIDES.length < 2) return;
+    setActiveBgSlide((current) => {
+      const next = (current + direction + HERO_BG_SLIDES.length) % HERO_BG_SLIDES.length;
+      setTrackPosition(next + 1);
+      return next;
+    });
   }, []);
 
   const goToSlide = useCallback((targetIndex: number) => {
-    if (animating.current || targetIndex === activeBgSlide) return;
-    animating.current = true;
-    const distance = targetIndex - activeBgSlide;
+    if (targetIndex === activeBgSlide) return;
     setActiveBgSlide(targetIndex);
-    setTrackPosition((position) => position + distance);
+    setTrackPosition(targetIndex + 1);
   }, [activeBgSlide]);
 
   useEffect(() => {
@@ -46,25 +43,6 @@ export function HeroSection() {
     const timer = window.setInterval(() => moveSlide(1), SLIDE_INTERVAL_MS);
     return () => window.clearInterval(timer);
   }, [moveSlide, paused]);
-
-  const handleTransitionEnd = (event: React.TransitionEvent<HTMLDivElement>) => {
-    if (event.target !== event.currentTarget || event.propertyName !== 'transform') return;
-
-    if (trackPosition === 0 || trackPosition === HERO_BG_SLIDES.length + 1) {
-      const wrappedPosition = trackPosition === 0 ? HERO_BG_SLIDES.length : 1;
-      setTransitionEnabled(false);
-      setTrackPosition(wrappedPosition);
-      requestAnimationFrame(() => {
-        requestAnimationFrame(() => {
-          setTransitionEnabled(true);
-          animating.current = false;
-        });
-      });
-      return;
-    }
-
-    animating.current = false;
-  };
 
   return (
     <section
@@ -86,16 +64,14 @@ export function HeroSection() {
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setPaused(false);
       }}
-      className="relative aspect-[16/8] min-h-[220px] sm:min-h-[320px] lg:min-h-[420px] bg-[#071b2d] text-white flex flex-col justify-center overflow-hidden w-full max-w-full focus-visible:outline-none"
+      className="relative aspect-[1.55/1] min-h-[240px] sm:min-h-[360px] lg:min-h-[480px] bg-[#071b2d] text-white flex flex-col justify-center overflow-hidden w-full max-w-full focus-visible:outline-none"
     >
       <div className="absolute inset-0 z-0 overflow-hidden bg-[#071b2d]">
         <div
-          className={`flex h-full w-full ${transitionEnabled ? 'transition-transform ease-in-out' : ''}`}
+          className="flex h-full w-full"
           style={{
             transform: `translate3d(-${trackPosition * 100}%, 0, 0)`,
-            transitionDuration: transitionEnabled ? `${SLIDE_TRANSITION_MS}ms` : '0ms',
           }}
-          onTransitionEnd={handleTransitionEnd}
         >
           {TRACK_SLIDES.map((slide, trackIndex) => {
             const isClone = trackIndex === 0 || trackIndex === TRACK_SLIDES.length - 1;
@@ -131,16 +107,16 @@ export function HeroSection() {
         </div>
       </div>
 
-      <div className="absolute bottom-5 right-4 z-20 flex items-center gap-2 rounded-full border border-white/20 bg-[#071b2d]/55 px-2 py-1.5 backdrop-blur-md sm:right-8 lg:right-12">
+      <div style={{ bottom: '8px', top: 'auto' }} className="absolute left-1/2 z-20 flex -translate-x-1/2 items-center gap-1.5 rounded-full border border-white/20 bg-[#071b2d]/65 px-1.5 py-1 backdrop-blur-md">
         <button
           type="button"
           onClick={() => moveSlide(-1)}
           aria-label="Show previous event banner"
-          className="grid h-8 w-8 place-items-center rounded-full text-white/90 transition hover:bg-white/15 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="grid h-7 w-7 place-items-center rounded-full text-white/90 transition hover:bg-white/15 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
-          <ChevronLeft className="h-4 w-4" />
+          <ChevronLeft className="h-3.5 w-3.5" />
         </button>
-        <div className="flex items-center gap-1.5 px-0.5" role="group" aria-label="Choose banner">
+        <div className="flex items-center gap-1 px-0.5" role="group" aria-label="Choose banner">
           {HERO_BG_SLIDES.map((slide, index) => (
             <button
               key={slide.id}
@@ -148,7 +124,7 @@ export function HeroSection() {
               onClick={() => goToSlide(index)}
               aria-label={`Show banner ${index + 1}: ${slide.title}`}
               aria-current={activeBgSlide === index ? 'true' : undefined}
-              className={`h-2.5 rounded-full transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${activeBgSlide === index ? 'w-6 bg-[#e8a62a]' : 'w-2.5 bg-white/65 hover:bg-white'}`}
+              className={`h-2 rounded-full transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${activeBgSlide === index ? 'w-4 bg-[#e8a62a]' : 'w-2 bg-white/65 hover:bg-white'}`}
             />
           ))}
         </div>
@@ -156,9 +132,9 @@ export function HeroSection() {
           type="button"
           onClick={() => moveSlide(1)}
           aria-label="Show next event banner"
-          className="grid h-8 w-8 place-items-center rounded-full text-white/90 transition hover:bg-white/15 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="grid h-7 w-7 place-items-center rounded-full text-white/90 transition hover:bg-white/15 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
-          <ChevronRight className="h-4 w-4" />
+          <ChevronRight className="h-3.5 w-3.5" />
         </button>
         <span className="sr-only" aria-live="polite">
           Banner {activeBgSlide + 1} of {HERO_BG_SLIDES.length}
