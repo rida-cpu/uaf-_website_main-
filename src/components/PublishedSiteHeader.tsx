@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
-import { BookOpen, Briefcase, Building2, ChevronDown, ChevronRight, CircleHelp, CloudSun, Download, FileText, GraduationCap, Leaf, Library, Receipt, Search, UserCheck } from 'lucide-react';
+import { BookOpen, Briefcase, Building2, ChevronDown, ChevronRight, CircleHelp, CloudSun, Download, FileText, GraduationCap, Leaf, Library, Menu, Receipt, Search, UserCheck, X } from 'lucide-react';
 import { PrimitiveRenderer } from '../page-builder/PrimitiveRenderer';
 import type { PrimitiveElement, PrimitiveMenuItem } from '../page-builder/elementPrimitives';
 import { isHiddenGuide } from '../lib/hiddenGuide';
@@ -224,6 +224,7 @@ export const PublishedSiteHeader: React.FC<PublishedSiteHeaderProps> = ({
   const containerRef = useRef<HTMLElement>(null);
   const [openMenuId, setOpenMenuId] = useState<string | null>(null);
   const [openSubmenuLabel, setOpenSubmenuLabel] = useState<string | null>(null);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const elements = data?.elements || [];
   const backgroundElements = elements.filter((element) => element.type === 'container');
   const utilityBackground = backgroundElements.find((element) => readY(element) < 42) || backgroundElements[0];
@@ -245,6 +246,61 @@ export const PublishedSiteHeader: React.FC<PublishedSiteHeaderProps> = ({
   const headerTemplateVersion = data?.meta?.headerTemplateVersion || 1;
   const legacyHeader = headerTemplateVersion < 2;
   const hasSearchControl = primaryItems.some((element) => element.type === 'button' && element.iconName === 'Search');
+  const getMobileMenuItems = (element: PrimitiveElement): PrimitiveMenuItem[] => {
+    const label = normalizeHeaderLabel(element.text || element.label);
+    const items = element.menuItems || [];
+    if (label === 'ABOUT') return defaultAboutMenu();
+    if (label === 'ADMINISTRATION' && headerTemplateVersion < 3) return defaultAdministrationMenu();
+    if (label === 'QUICK LINKS') return QUICK_LINK_MENU_ITEMS;
+    return canonicalMenuItems(items);
+  };
+  const getMobileFacultyId = (label: string) => {
+    const normalized = normalizeHeaderLabel(label);
+    if (normalized.includes('VETERINARY')) return 'fac-vet';
+    if (normalized.includes('ARTS AND HUMANITIES')) return 'fac-arts';
+    if (normalized.includes('SOCIAL SCIENCES')) return 'fac-social';
+    if (normalized.includes('FOOD, NUTRITION') || normalized.includes('FOOD NUTRITION')) return 'fac-food';
+    if (normalized.includes('HEALTH AND PHARMACEUTICAL')) return 'fac-health';
+    if (normalized.includes('ANIMAL HUSBANDRY')) return 'fac-husbandry';
+    if (normalized.includes('ENGINEERING AND TECHNOLOGY')) return 'fac-engg';
+    if (normalized === 'FACULTY OF SCIENCES') return 'fac-sci';
+    if (normalized.includes('AGRICULTURE')) return 'fac-agri';
+    return null;
+  };
+  const renderMobileMenuItems = (items: PrimitiveMenuItem[], depth = 0): React.ReactNode => (
+    <div className={depth === 0 ? 'space-y-1 pb-2 pl-2' : 'ml-2 space-y-1 border-l border-white/15 pb-1 pl-2'}>
+      {items.filter((item) => !isHiddenGuide(item.label, item.url)).map((item) => {
+        if (item.children?.length) return (
+          <details key={item.label} className="rounded-lg">
+            <summary className="flex cursor-pointer list-none items-center justify-between rounded-lg px-3 py-2.5 text-sm font-semibold text-blue-100 hover:bg-white/10 hover:text-white">
+              {item.label}<ChevronDown className="h-4 w-4 shrink-0 text-amber-300" />
+            </summary>
+            {renderMobileMenuItems(item.children, depth + 1)}
+          </details>
+        );
+        const facultyId = getMobileFacultyId(item.label);
+        const href = canonicalHeaderHref(item.label, item.url);
+        return (
+          <a
+            key={item.label}
+            href={facultyId ? '/?page=faculty-staff' : href}
+            target={!facultyId && href.startsWith('http') ? '_blank' : undefined}
+            rel={!facultyId && href.startsWith('http') ? 'noreferrer' : undefined}
+            onClick={(event) => {
+              if (facultyId && onSelectFaculty) {
+                event.preventDefault();
+                onSelectFaculty(facultyId, 'overview');
+              }
+              setMobileMenuOpen(false);
+            }}
+            className="block rounded-lg px-3 py-2.5 text-sm text-blue-100 hover:bg-white/10 hover:text-white"
+          >
+            {item.label}
+          </a>
+        );
+      })}
+    </div>
+  );
   useEffect(() => {
     if (!openMenuId) return;
     const closeMenu = (event: MouseEvent) => {
@@ -478,7 +534,7 @@ export const PublishedSiteHeader: React.FC<PublishedSiteHeaderProps> = ({
   return (
     <header ref={containerRef} className="sticky top-0 z-50 w-full overflow-visible font-sans">
       <div
-        className="w-full border-solid"
+        className="hidden xl:block w-full border-solid"
         style={{
           height: utilityHeight,
           backgroundColor: utilityStyle.bgColor || '#ffffff',
@@ -523,7 +579,7 @@ export const PublishedSiteHeader: React.FC<PublishedSiteHeaderProps> = ({
               </div>
             )}
           </div>
-          <nav aria-label="University navigation" className="ml-auto flex h-full min-w-0 items-center" style={{ gap: 'clamp(10px, 1.05vw, 20px)' }}>
+          <nav aria-label="University navigation" className="ml-auto hidden h-full min-w-0 items-center xl:flex" style={{ gap: 'clamp(10px, 1.05vw, 20px)' }}>
             {primaryItems.map((element) => renderFlowItem(element, 'navbar'))}
             {legacyHeader && !hasSearchControl && (
               <button
@@ -536,8 +592,60 @@ export const PublishedSiteHeader: React.FC<PublishedSiteHeaderProps> = ({
               </button>
             )}
           </nav>
+          <button
+            type="button"
+            aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={mobileMenuOpen}
+            aria-controls="published-mobile-navigation"
+            onClick={() => setMobileMenuOpen((open) => !open)}
+            className="ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/25 bg-white/10 text-white transition hover:bg-white/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e8a62a] xl:hidden"
+          >
+            {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
         </div>
       </div>
+      {mobileMenuOpen && (
+        <div id="published-mobile-navigation" className="absolute left-0 right-0 top-full z-[100] max-h-[calc(100dvh-5rem)] overflow-y-auto border-b-2 border-[#ed9d09] bg-[#102f73] px-4 py-4 text-white shadow-2xl xl:hidden sm:px-6">
+          <button type="button" onClick={() => { setMobileMenuOpen(false); onOpenSearch?.(); }} className="mb-3 flex w-full items-center gap-3 rounded-xl border border-white/15 bg-white/10 px-4 py-3 text-left text-sm font-semibold">
+            <Search className="h-4 w-4 text-amber-300" /> Search UAF
+          </button>
+          <details open className="border-b border-white/15 py-2">
+            <summary className="cursor-pointer list-none py-2 text-xs font-extrabold uppercase tracking-[0.14em] text-amber-300">Top header links</summary>
+            <div className="grid gap-1 pb-2 sm:grid-cols-2">
+              {[...utilityLeft, ...utilityRight].filter((element) => !isHiddenGuide(element.text || element.label, element.url)).map((element) => {
+                const label = element.text || element.label || 'Link';
+                const items = getMobileMenuItems(element);
+                const href = normalizeHeaderLabel(label).includes('COMPLAINT')
+                  ? 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=bAnfdXKL5Eibkcv3nYfuOumKB54nspVDniZ1E3aNzBNUN1hBMk9LS09DWlEwVFdZRzRUOVRQVDJBWS4u'
+                  : canonicalHeaderHref(label, element.url);
+                if (items.length) return (
+                  <details key={element.id} className="rounded-lg bg-white/5 px-3">
+                    <summary className="cursor-pointer list-none py-2.5 text-sm font-semibold">{label}</summary>
+                    <div className="border-t border-white/10 pt-1">{renderMobileMenuItems(items)}</div>
+                  </details>
+                );
+                return <a key={element.id} href={href} target={href.startsWith('http') ? '_blank' : undefined} rel={href.startsWith('http') ? 'noreferrer' : undefined} onClick={() => setMobileMenuOpen(false)} className="rounded-lg px-3 py-2.5 text-sm font-semibold text-blue-50 hover:bg-white/10">{label}</a>;
+              })}
+            </div>
+          </details>
+          <div className="divide-y divide-white/15">
+            {primaryItems.filter((element) => !isHiddenGuide(element.text || element.label, element.url) && !(element.type === 'button' && element.iconName === 'Search')).map((element) => {
+              const label = element.text || element.label || 'Link';
+              const items = getMobileMenuItems(element);
+              const isHome = normalizeHeaderLabel(label) === 'HOME';
+              const href = canonicalHeaderHref(label, element.url);
+              if (items.length) return (
+                <details key={element.id} className="py-1">
+                  <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-sm font-extrabold uppercase tracking-wide">{label}<ChevronDown className="h-4 w-4 text-amber-300" /></summary>
+                  {renderMobileMenuItems(items)}
+                </details>
+              );
+              if (isHome) return <button key={element.id} type="button" onClick={() => { setMobileMenuOpen(false); onNavigateHome?.(); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="block w-full py-3 text-left text-sm font-extrabold uppercase tracking-wide hover:text-amber-300">{label}</button>;
+              return <a key={element.id} href={href} target={href.startsWith('http') ? '_blank' : undefined} rel={href.startsWith('http') ? 'noreferrer' : undefined} onClick={() => setMobileMenuOpen(false)} className="block py-3 text-sm font-extrabold uppercase tracking-wide hover:text-amber-300">{label}</a>;
+            })}
+          </div>
+        </div>
+      )}
     </header>
   );
 };

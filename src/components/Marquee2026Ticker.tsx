@@ -62,8 +62,8 @@ export const Marquee2026Ticker: React.FC = () => {
       <div className="w-full max-w-[1400px] min-w-0 mx-auto flex items-center justify-between gap-3">
         {/* Left Sticky Label with Gold Accent Border */}
         <div className="flex items-center gap-2 shrink-0 z-10 bg-[#071b2d] pr-3 py-0.5 border-r-2 border-[#c99738]/60">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#e8a62a] text-[#071b2d] font-bold text-[11px] tracking-wide shadow-xs animate-pulse">
-            <Bell className="w-3.5 h-3.5" />
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#e8a62a] text-[#071b2d] font-bold text-xs tracking-wide shadow-xs animate-pulse">
+            <Bell className="w-4 h-4" />
             <span>2026 ALERTS</span>
           </span>
           <span className="hidden sm:inline-block text-[11px] font-semibold text-blue-300">
@@ -86,7 +86,7 @@ export const Marquee2026Ticker: React.FC = () => {
                 className="inline-flex items-center gap-2 hover:text-[#e8a62a] transition-colors group cursor-pointer"
               >
                 <span
-                  className={`px-2 py-0.5 rounded text-[10px] font-bold tracking-wider uppercase ${
+                  className={`px-2 py-0.5 rounded text-[11px] font-bold tracking-wider uppercase ${
                     item.isHot
                       ? 'bg-rose-900/70 text-rose-200 border border-rose-700/60'
                       : 'bg-[#1d4e89]/70 text-blue-200 border border-blue-600/50'
