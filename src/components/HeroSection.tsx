@@ -33,6 +33,14 @@ export function HeroSection() {
     setTrackPosition((position) => position + direction);
   }, []);
 
+  const goToSlide = useCallback((targetIndex: number) => {
+    if (animating.current || targetIndex === activeBgSlide) return;
+    animating.current = true;
+    const distance = targetIndex - activeBgSlide;
+    setActiveBgSlide(targetIndex);
+    setTrackPosition((position) => position + distance);
+  }, [activeBgSlide]);
+
   useEffect(() => {
     if (paused) return;
     const timer = window.setInterval(() => moveSlide(1), SLIDE_INTERVAL_MS);
@@ -78,7 +86,7 @@ export function HeroSection() {
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setPaused(false);
       }}
-      className="relative aspect-[16/9] min-h-[220px] sm:min-h-[360px] lg:min-h-[480px] bg-[#071b2d] text-white flex flex-col justify-center overflow-hidden w-full max-w-full focus-visible:outline-none"
+      className="relative aspect-[16/8] min-h-[220px] sm:min-h-[320px] lg:min-h-[420px] bg-[#071b2d] text-white flex flex-col justify-center overflow-hidden w-full max-w-full focus-visible:outline-none"
     >
       <div className="absolute inset-0 z-0 overflow-hidden bg-[#071b2d]">
         <div
@@ -108,7 +116,7 @@ export function HeroSection() {
                   aria-hidden="true"
                   loading={trackIndex === 1 ? 'eager' : 'lazy'}
                   decoding="async"
-                  className="absolute inset-0 h-full w-full bg-[#071b2d] object-contain object-center"
+                  className="absolute inset-0 h-full w-full bg-[#071b2d] object-cover object-center"
                 />
                 {!slide.image.startsWith('/banners/') && <div
                   className="absolute inset-0"
@@ -132,6 +140,18 @@ export function HeroSection() {
         >
           <ChevronLeft className="h-4 w-4" />
         </button>
+        <div className="flex items-center gap-1.5 px-0.5" role="group" aria-label="Choose banner">
+          {HERO_BG_SLIDES.map((slide, index) => (
+            <button
+              key={slide.id}
+              type="button"
+              onClick={() => goToSlide(index)}
+              aria-label={`Show banner ${index + 1}: ${slide.title}`}
+              aria-current={activeBgSlide === index ? 'true' : undefined}
+              className={`h-2.5 rounded-full transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${activeBgSlide === index ? 'w-6 bg-[#e8a62a]' : 'w-2.5 bg-white/65 hover:bg-white'}`}
+            />
+          ))}
+        </div>
         <button
           type="button"
           onClick={() => moveSlide(1)}
