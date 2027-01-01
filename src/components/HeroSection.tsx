@@ -99,7 +99,7 @@ export function HeroSection() {
                   aria-hidden="true"
                   loading={trackIndex === 1 ? 'eager' : 'lazy'}
                   decoding="async"
-                  className="absolute inset-0 h-full w-full bg-[#071b2d] object-cover object-center"
+                  className="absolute inset-0 h-full w-full bg-[#071b2d] object-cover object-right sm:object-center"
                 />
                 {!slide.image.startsWith('/banners/') && <div
                   className="absolute inset-0"
@@ -113,6 +113,14 @@ export function HeroSection() {
           })}
         </div>
       </div>
+
+      {isArtworkBanner && (
+        <div className="pointer-events-none absolute inset-x-3 bottom-12 z-10 rounded-xl border border-white/20 bg-[#071b2d]/90 px-3.5 py-2.5 text-white shadow-xl backdrop-blur-sm sm:hidden">
+          <h2 className="line-clamp-2 text-sm font-bold leading-snug">
+            {HERO_BG_SLIDES[activeBgSlide].title}
+          </h2>
+        </div>
+      )}
 
       <div style={{ bottom: '8px', top: 'auto' }} className="absolute left-1/2 z-20 flex -translate-x-1/2 items-center gap-1.5 rounded-full border border-white/20 bg-[#071b2d]/65 px-1.5 py-1 backdrop-blur-md">
         <button
