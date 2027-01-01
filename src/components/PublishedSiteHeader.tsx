@@ -610,7 +610,6 @@ export const PublishedSiteHeader: React.FC<PublishedSiteHeaderProps> = ({
             <Search className="h-4 w-4 text-amber-300" /> Search UAF
           </button>
           <details open className="border-b border-white/15 py-2">
-            <summary className="cursor-pointer list-none py-2 text-xs font-extrabold uppercase tracking-[0.14em] text-amber-300">Top header links</summary>
             <div className="grid gap-1 pb-2 sm:grid-cols-2">
               {[...utilityLeft, ...utilityRight].filter((element) => !isHiddenGuide(element.text || element.label, element.url)).map((element) => {
                 const label = element.text || element.label || 'Link';

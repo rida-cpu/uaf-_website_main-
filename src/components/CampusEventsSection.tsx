@@ -39,13 +39,17 @@ export const LATEST_NEWS: LatestNewsStory[] = [
     link: 'https://web.uaf.edu.pk/News/NewsDetail/2236'
   },
   {
-    id: 'news-2231',
-    title: 'Student leadership and excellence at UAF',
-    date: '15 Dec 2026',
-    category: 'University Events',
-    image: '/banners/ban2.jpeg',
-    description: 'Empowering the next generation of scholars, researchers, and global agricultural leaders.',
-    link: 'https://web.uaf.edu.pk/News/NewsDetail/2231'
+    id: 'news-quaid-tribute',
+    title: 'UAF community remembers Quaid-e-Azam Muhammad Ali Jinnah',
+    date: '',
+    category: 'Campus Events',
+    image: '/banners/ban4.jpeg',
+    description: 'Students and staff gathered for a 150th birth anniversary tribute hosted by Majlis-e-Quaid-o-Iqbal at UAF.',
+    link: '/?page=news-detail&id=quaid-tribute',
+    details: [
+      'The University of Agriculture, Faisalabad community gathered to remember Quaid-e-Azam Muhammad Ali Jinnah on the occasion of his 150th birth anniversary.',
+      'The tribute was hosted by Majlis-e-Quaid-o-Iqbal at UAF and brought students and staff together to reflect on his legacy.'
+    ]
   },
   {
     id: 'news-somali-delegation',
@@ -78,6 +82,19 @@ export const LATEST_NEWS: LatestNewsStory[] = [
       'The discussion covered soybean development, including UAF’s registered heat-tolerant, short-duration soybean lines and plans to expand production.',
       'Delegates expressed interest in collaboration in agriculture, dairy, seed development, processing, and supply-chain modernisation, including possible joint ventures.',
       'The delegation visited UAF research and innovation facilities, including the Seed Processing Centre, Water Management Research Centre, Centre for Advanced Studies, Pak-Korea Nutrition Centre, Bioenergy Research Centre, and Confucius Institute.'
+    ]
+  },
+  {
+    id: 'news-food-safety-seminar',
+    title: 'UAF and Punjab Food Authority support food startup safety',
+    date: '',
+    category: 'Food Safety',
+    image: '/banners/ban5.jpeg',
+    description: 'A seminar and panel discussion at the CAS Auditorium focused on food safety compliance for startups.',
+    link: '/?page=news-detail&id=food-safety-seminar',
+    details: [
+      'The Business Incubation Center at the University of Agriculture, Faisalabad partnered with the Punjab Food Authority for an interactive seminar and panel discussion.',
+      'The event focused on helping food startups understand and strengthen food safety compliance.'
     ]
   }
 ];

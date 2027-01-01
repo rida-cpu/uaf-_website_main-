@@ -105,6 +105,19 @@ const pageTargetPath = (target: string, section?: string) => {
 
 function AppContent() {
   useEffect(() => installDocumentLinkSync(), []);
+  const [showWelcomeSplash, setShowWelcomeSplash] = useState(true);
+  const [welcomeSplashReady, setWelcomeSplashReady] = useState(false);
+  const [welcomeSplashFading, setWelcomeSplashFading] = useState(false);
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => setWelcomeSplashReady(true));
+    const fadeTimer = window.setTimeout(() => setWelcomeSplashFading(true), 3400);
+    const hideTimer = window.setTimeout(() => setShowWelcomeSplash(false), 4000);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.clearTimeout(fadeTimer);
+      window.clearTimeout(hideTimer);
+    };
+  }, []);
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const cardSelector = 'main article[class*="rounded"][class*="bg-white"]';
@@ -802,6 +815,14 @@ function AppContent() {
   // ========================================================
   return (
     <div className="min-h-screen w-full max-w-full overflow-x-hidden bg-white text-stone-900 font-sans selection:bg-[#163887] selection:text-white flex flex-col">
+      {showWelcomeSplash && (
+        <div role="status" aria-live="polite" aria-label="Welcome to the University of Agriculture, Faisalabad" className={`fixed inset-0 z-[200] flex flex-col items-center justify-center bg-[#071b2d] px-6 text-center text-white transition-opacity duration-500 ease-out ${welcomeSplashFading ? 'opacity-0' : 'opacity-100'}`}>
+          <img src="/uaf_logo.jpg" alt="University of Agriculture, Faisalabad emblem" className={`mb-6 h-36 w-36 rounded-full border-4 border-[#e8a62a] bg-white object-contain shadow-2xl transition-all duration-500 ease-out sm:h-44 sm:w-44 ${welcomeSplashReady ? 'translate-y-0 scale-100 opacity-100' : 'translate-y-3 scale-95 opacity-0'}`} />
+          <p style={{ transitionDelay: '120ms' }} className={`text-xs font-bold uppercase tracking-[0.24em] text-[#e8a62a] transition-all duration-500 ease-out ${welcomeSplashReady ? 'translate-y-0 opacity-100' : 'translate-y-3 opacity-0'}`}>University of Agriculture, Faisalabad</p>
+          <h1 style={{ transitionDelay: '240ms' }} className={`mt-3 font-serif-heading text-3xl font-bold transition-all duration-500 ease-out sm:text-5xl ${welcomeSplashReady ? 'translate-y-0 opacity-100' : 'translate-y-3 opacity-0'}`}>Welcome to UAF</h1>
+          <p style={{ transitionDelay: '360ms' }} className={`mt-3 max-w-xl text-sm text-blue-100 transition-all duration-500 ease-out sm:text-base ${welcomeSplashReady ? 'translate-y-0 opacity-100' : 'translate-y-3 opacity-0'}`}>A place for learning, research, and growth since 1906.</p>
+        </div>
+      )}
       {/* 1. Main University Header with CMS Portal Buttons & Auth */}
       {!currentFacultyView && (publishedSiteHeader ? <PublishedSiteHeader
         data={publishedSiteHeader}

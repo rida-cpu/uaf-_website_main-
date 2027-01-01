@@ -109,6 +109,9 @@ export const AdministrationSection: React.FC = () => {
             }`}
           >
             <div className="bg-[#102a43] text-white rounded-2xl p-8 sm:p-10 shadow-2xl border border-white/10 relative overflow-hidden space-y-6 transition-transform duration-500 hover:-translate-y-2">
+              <img src="/administration-building.jpg" alt="UAF administration building" className="absolute inset-x-0 top-0 h-40 w-full object-cover opacity-25" />
+              <div className="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-[#102a43]/25 to-[#102a43]" />
+              <div className="relative z-10 space-y-6">
               <div className="w-14 h-14 rounded-full bg-[#e8a62a] text-[#071b2d] flex items-center justify-center text-2xl shadow-lg">
                 <Building2 className="w-7 h-7" />
               </div>
@@ -138,6 +141,8 @@ export const AdministrationSection: React.FC = () => {
                   <span>Quality Enhancement Cell (QEC)</span>
                   <span className="text-[#e8a62a] font-bold">HEC W-Category</span>
                 </div>
+              </div>
+
               </div>
 
             </div>

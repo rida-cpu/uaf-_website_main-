@@ -4,7 +4,14 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { LATEST_NEWS } from './CampusEventsSection';
 
-const HERO_BG_SLIDES = LATEST_NEWS.filter((story) => story.image.startsWith('/banners/')).sort((a, b) => {
+const HERO_BANNER_IMAGES = new Set([
+  '/banners/convo.jpeg',
+  '/banners/ban3.jpeg',
+  '/banners/ban4.jpeg',
+  '/banners/ban5.jpeg',
+]);
+
+const HERO_BG_SLIDES = LATEST_NEWS.filter((story) => HERO_BANNER_IMAGES.has(story.image)).sort((a, b) => {
   const dateA = a.date ? new Date(a.date).getTime() : 0;
   const dateB = b.date ? new Date(b.date).getTime() : 0;
   return dateB - dateA;
@@ -64,7 +71,7 @@ export function HeroSection() {
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setPaused(false);
       }}
-      className="relative aspect-[1.55/1] min-h-[240px] sm:min-h-[360px] lg:min-h-[480px] bg-[#071b2d] text-white flex flex-col justify-center overflow-hidden w-full max-w-full focus-visible:outline-none"
+      className="relative h-[clamp(320px,calc(100svh-250px),680px)] min-h-0 bg-[#071b2d] text-white flex flex-col justify-center overflow-hidden w-full max-w-full focus-visible:outline-none"
     >
       <div className="absolute inset-0 z-0 overflow-hidden bg-[#071b2d]">
         <div
